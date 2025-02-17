@@ -110,5 +110,3 @@ Enable the **"Streaming" XTTS extension** setting inside **SillyTavern**.
 - Don’t forget to specify the **host and port** when doing so.
 
 ---
-
-This guide ensures a clean and easy-to-read format for GitHub Wiki pages. Let me know if you need further refinements!
