@@ -360,9 +360,7 @@ Step 1 — Download Raspberry Pi Imager
 
 Once you reach the desktop or connect via SSH, open a terminal and run:
 
-```bash
-sudo apt update && sudo apt full-upgrade -y
-sudo reboot```
+```bash sudo apt update && sudo apt full-upgrade -y sudo reboot
 
 ***
 <br>
