@@ -333,11 +333,11 @@
 * Click “Choose OS” → select: Raspberry Pi OS (64-bit)
 * Click “Choose Storage” → pick your microSD card.
 * Click the gear icon (bottom right) to open advanced settings, where you can:
-1. Enable SSH (useful for headless setup)
-2. Set a hostname
-3. Configure Wi-Fi (SSID, password, country)
-4. Set a username and password
-5. Choose locale/time zone/keyboard layout
+> Enable SSH (useful for headless setup)
+> Set a hostname
+> Configure Wi-Fi (SSID, password, country)
+> Set a username and password
+> Choose locale/time zone/keyboard layout
 * Click Save → then Write, Wait a few minutes for the process to complete.
 
 🧠 Step 3 — Boot the Raspberry Pi 5
