@@ -402,3 +402,32 @@ Then navigate to Enable the Camera, I2C, SPI, VNC.
 
 
 # 🧠 TARS Software Installation
+
+📂 Step 1 — Clone the TARS-AI Repository
+
+1. Open a terminal on your Raspberry Pi.
+2. Install Python venv (if not already installed) and clone the repository:
+```bash
+sudo apt install python3-venv -y
+```
+```bash
+git clone https://github.com/TARS-AI-Community/TARS-AI
+```
+3. Navigate to the cloned directory:
+```bash
+cd TARS-AI
+```
+4.Update script permissions:
+```
+chmod 777 Install.sh
+```
+5. Allow the script to be executable:
+```
+chmod a+x Install.sh
+```
+6. Run the installation:
+```
+sudo ./Install.sh
+```
+
+
