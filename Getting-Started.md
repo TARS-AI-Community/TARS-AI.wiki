@@ -4,22 +4,6 @@ Welcome to the TARS-AI Wiki! This Wiki provides detailed information about TARS-
 ## Introduction
 TARS-AI is a project aimed at recreating the TARS robot from the movie Interstellar. This project includes AI functionalities and servo-driven movements, making it a fascinating intersection of robotics and artificial intelligence.
 
-## Quick Links
-<p align="center">
-    <a href="https://discord.gg/AmE2Gv9EUt">
-      <img alt="discord invitation link" src="https://dcbadge.vercel.app/api/server/uXkqkz3mJJ?style=flat" align="center" />
-    </a>
-    <a href="https://www.youtube.com/@TARS-AI.py.youtube">
-        <img src="https://img.shields.io/badge/YouTube-red?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" align="center" />
-    </a>
-    <a href="https://www.instagram.com/tars.ai.py">
-        <img src="https://img.shields.io/badge/Instagram-purple?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" align="center" />
-    </a>
-    <a href="https://www.tiktok.com/@tars.ai.py">
-        <img src="https://img.shields.io/badge/TikTok-black?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" align="center" />
-    </a>
-</p>
-
 <p align="center"><a href="https://github.com/pyrater/TARS-AI"><img width=50% alt="" src="/media/tars-ai.png" /></a></p>
 
 ## Getting Started
@@ -81,3 +65,20 @@ As we continue to build and expand upon the TARS project, below are the guidelin
 - Foster an open and respectful community by maintaining transparency in crediting the work of all contributors.
 
 These guidelines ensure that the TARS project respects the intellectual property of the original creators while fostering a collaborative and innovative community. Let’s work together to keep this project thriving and inspiring!
+
+## Quick Links
+<p align="center">
+    <a href="https://discord.gg/AmE2Gv9EUt">
+      <img alt="discord invitation link" src="https://dcbadge.vercel.app/api/server/uXkqkz3mJJ?style=flat" align="center" />
+    </a>
+    <a href="https://www.youtube.com/@TARS-AI.py.youtube">
+        <img src="https://img.shields.io/badge/YouTube-red?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" align="center" />
+    </a>
+    <a href="https://www.instagram.com/tars.ai.py">
+        <img src="https://img.shields.io/badge/Instagram-purple?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" align="center" />
+    </a>
+    <a href="https://www.tiktok.com/@tars.ai.py">
+        <img src="https://img.shields.io/badge/TikTok-black?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" align="center" />
+    </a>
+</p>
+
