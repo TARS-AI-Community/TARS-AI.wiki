@@ -418,15 +418,15 @@ git clone https://github.com/TARS-AI-Community/TARS-AI
 cd TARS-AI
 ```
 4.Update script permissions:
-```
+```console
 chmod 777 Install.sh
 ```
 5. Allow the script to be executable:
-```
+```console
 chmod a+x Install.sh
 ```
 6. Run the installation:
-```
+```console
 sudo ./Install.sh
 ```
 
