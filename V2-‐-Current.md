@@ -310,13 +310,16 @@
 
 🧩 What You’ll Need
 - **Raspberry Pi 5**
+- **Active Cooler**
 - **microSD card** (16 GB minimum, 32 GB+ recommended)
 - **microSD card reader** for your computer
 - **HDMI cable + monitor**
 - **Keyboard and mouse**
 - **USB-C power supply** (27 W official recommended)
-- *(Optional)* Ethernet cable or Wi-Fi access
 
+Before anything else, install the active cooler on the raspberry pi.
+
+<br>
 <br>
 
 ⬇️ Step 1 — Download Raspberry Pi Imager
@@ -324,6 +327,7 @@
    🔗 [https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
 2. Download and install **Raspberry Pi Imager** for your operating system (Windows, macOS, or Ubuntu).
 
+<br>
 <br>
 
 💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
@@ -342,7 +346,7 @@
    Wait a few minutes for the flashing process to complete.
 
 <br>
-
+<br>
 
 ⚙️ Step 3 - Modify the config.txt File for DSI Display
     - After flashing is complete, open the boot partition on your SD card (should show up as a drive in File Explorer).
@@ -358,6 +362,8 @@ NOTE: You may already have the “dtoverlay=vc4-kms-v3d” line in your config.t
     - Save the file.
     - Right-click the SD card and choose Eject.
 
+<br>
+<br>
 
 🔌 Step 4 — Boot the Raspberry Pi 5
 
@@ -376,6 +382,7 @@ sudo reboot
 ```
 This ensures you’re running the latest kernel and firmware optimized for Raspberry Pi 5.
 
+<br>
 <br>
 
 🧩 Step 6 - Enable Interfaces
