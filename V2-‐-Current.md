@@ -343,7 +343,23 @@
 
 <br>
 
-🔌 Step 3 — Boot the Raspberry Pi 5
+
+⚙️ Step 3 - Modify the config.txt File for DSI Display
+    - After flashing is complete, open the boot partition on your SD card (should show up as a drive in File Explorer).
+    - Open the file: config.txt.
+    - Scroll to the bottom and add the following lines:
+
+```
+dtoverlay=vc4-kms-v3d
+dtoverlay=vc4-kms-dsi-waveshare-panel,7_0_inchC,dsi0
+```
+
+NOTE: You may already have the “dtoverlay=vc4-kms-v3d” line in your config.txt. In that case, you DO NOT need to add it again.
+    - Save the file.
+    - Right-click the SD card and choose Eject.
+
+
+🔌 Step 4 — Boot the Raspberry Pi 5
 
 1. Insert the **microSD card** into your Raspberry Pi 5.
 2. Connect the **monitor**, **keyboard**, **mouse**.
@@ -351,7 +367,7 @@
 
 <br>
 
-🔄 Step 4 — Update the System
+🔄 Step 5 — Update the System
 
 Once you reach the desktop or connect via SSH, open a terminal and run:
 ```bash 
@@ -362,7 +378,7 @@ This ensures you’re running the latest kernel and firmware optimized for Raspb
 
 <br>
 
-🧩 Optional — Enable Interfaces
+🧩 Step 6 - Enable Interfaces
 
 If you need to enable interfaces like camera, I2C, or SPI, run:
 ```bash
