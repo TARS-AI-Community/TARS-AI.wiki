@@ -316,16 +316,22 @@
 * Keyboard and mouse
 * USB-C power supply (27 W official recommended)
 
+<br>
+<br>
+
 🪄 Step 1 — Download Raspberry Pi Imager
 * On your computer, go to the official Raspberry Pi site:
 🔗 https://www.raspberrypi.com/software/
 * Download and install Raspberry Pi Imager (available for Windows, macOS, Ubuntu).
 
+<br>
+<br>
+
 💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
-Launch Raspberry Pi Imager.
-Click “Choose Device” → select Raspberry Pi 5.
-Click “Choose OS” → select:
-Raspberry Pi OS (64-bit) → (Recommended, Bookworm release)
+* Launch Raspberry Pi Imager.
+* Click “Choose Device” → select Raspberry Pi 5.
+* Click “Choose OS” → select:
+** Raspberry Pi OS (64-bit)
 (You can also select “Other” → “Raspberry Pi OS (Legacy)” for older setups.)
 Click “Choose Storage” → pick your microSD card.
 Click the gear icon (bottom right) to open advanced settings, where you can:
