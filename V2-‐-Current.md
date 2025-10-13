@@ -1,29 +1,15 @@
 # Hardware Requirements
 
-<html>
-<head>
-	
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 25.2.5.2 (Windows)"/>
-	<style type="text/css">
-		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Liberation Sans"; font-size:x-small }
-		a.comment-indicator:hover + comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em;  } 
-		a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em;  } 
-		comment { display:none;  } 
-	</style>
-	
-</head>
+
 
 <body>
 
 Category | Component | Description | Quantity | Link
 -- | -- | -- | -- | --
-3D Printing | 3D Printer | Ex: A1, P1S, etc. AMS recommended. | 1 | Buy (US)
+3D Printing | 3D Printer | Any printer will do as long as the bed is at least 180x180 |   |  
 PETG Filament (RECOMMENDED) | Rigid components. | 2 | Buy (US)
 PLA Filament (ALTERNATIVE) | Rigid components. Cheaper and less durable. | 2 | Buy (US)
 TPU Filament (OPTIONAL) | For all flexible parts. | 1 | Buy (US)
-Print Files | See 3D printing guide. | 1 |  
 Core Components | Raspberry Pi 5 (4GB+ RAM) | Main computing unit | 1 | Buy (US)
 Raspberry Pi 5 Active Cooler | Fan and Heat Sink for Pi | 1 | Buy (US)
 5” 1024x600 LCD Display | Main display | 1 | Buy (US)
@@ -59,15 +45,12 @@ Hailo HAT Modifications (OPTIONAL) | 26 TOPS Hailo HAT Module | AI Accelerator B
 M2.5 40mm Fastener Screws | Used to secure Hailo HAT | 4 | Buy (US)
 
 
-</body>
 
-</html>
 Category	Component	Description	Quantity	Link
-3D Printing	3D Printer	Ex: A1, P1S, etc. AMS recommended.	1	[Buy (US)](https://us.store.bambulab.com/collections/3d-printer)
+3D Printing	3D Printer	Any printer will do as long as the bed is at least 180x180		
 	PETG Filament (RECOMMENDED)	Rigid components.	2	[Buy (US)](https://us.store.bambulab.com/products/petg-hf)
 	PLA Filament (ALTERNATIVE)	Rigid components. Cheaper and less durable.	2	[Buy (US)](https://us.store.bambulab.com/products/pla-basic-filament?skr=yes)
 	TPU Filament (OPTIONAL)	For all flexible parts.	1	[Buy (US)](https://us.store.bambulab.com/products/tpu-for-ams)
-	Print Files	See [3D printing guide](https://docs-tars-ai.vercel.app/build/3d_print).	1	
 Core Components	Raspberry Pi 5 (4GB+ RAM)	Main computing unit	1	[Buy (US)](https://docs-tars-ai.vercel.app/build/bom#)
 	Raspberry Pi 5 Active Cooler	Fan and Heat Sink for Pi	1	[Buy (US)](https://a.co/d/67AzMT5)
 	5” 1024x600 LCD Display	Main display	1	[Buy (US)](https://a.co/d/gGMHsmu)
