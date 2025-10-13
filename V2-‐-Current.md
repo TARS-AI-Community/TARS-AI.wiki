@@ -306,4 +306,4 @@
 <br>
 <br>
 
-# * Raspberry pi OS Installation
+# Raspberry pi OS Installation
