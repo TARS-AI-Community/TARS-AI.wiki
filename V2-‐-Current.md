@@ -308,7 +308,7 @@
 
 # 💻 Raspberry Pi OS Installation
 
-## 🧩 What You’ll Need
+🧩 What You’ll Need
 
 - **Raspberry Pi 5**
 - **microSD card** (16 GB minimum, 32 GB+ recommended)
@@ -318,17 +318,15 @@
 - **USB-C power supply** (27 W official recommended)
 - *(Optional)* Ethernet cable or Wi-Fi access
 
----
 
-## 🪄 Step 1 — Download Raspberry Pi Imager
+🪄 Step 1 — Download Raspberry Pi Imager
 
 1. Go to the official Raspberry Pi site:  
    🔗 [https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
 2. Download and install **Raspberry Pi Imager** for your operating system (Windows, macOS, or Ubuntu).
 
----
 
-## 💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
+💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
 
 1. Launch **Raspberry Pi Imager**.
 2. Click **“Choose Device”** → select **Raspberry Pi 5**.
@@ -345,9 +343,8 @@
 6. Click **Save** → then **Write**.  
    Wait a few minutes for the flashing process to complete.
 
----
 
-## 🧠 Step 3 — Boot the Raspberry Pi 5
+🧠 Step 3 — Boot the Raspberry Pi 5
 
 1. Insert the **microSD card** into your Raspberry Pi 5.
 2. Connect the **monitor**, **keyboard**, **mouse**, and **power cable**.
@@ -358,9 +355,8 @@
    - Connect to **Wi-Fi**
    - Allow the system to **update** when prompted
 
----
 
-## 🧱 Step 4 — Update the System
+🧱 Step 4 — Update the System
 
 Once you reach the desktop or connect via SSH, open a terminal and run:
 
