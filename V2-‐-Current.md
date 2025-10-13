@@ -308,69 +308,64 @@
 
 # 💻 Raspberry Pi OS Installation
 
-## What You’ll Need:
-* Raspberry Pi 5
-* microSD card (16 GB minimum, 32 GB+ recommended)
-* microSD card reader for your computer
-* HDMI cable with micro HD + monitor
-* Keyboard and mouse
-* USB-C power supply (27 W official recommended)
+## 🧩 What You’ll Need
 
-<br>
-<br>
+- **Raspberry Pi 5**
+- **microSD card** (16 GB minimum, 32 GB+ recommended)
+- **microSD card reader** for your computer
+- **HDMI cable + monitor**
+- **Keyboard and mouse**
+- **USB-C power supply** (27 W official recommended)
+- *(Optional)* Ethernet cable or Wi-Fi access
 
-🪄 Step 1 — Download Raspberry Pi Imager
-* On your computer, go to the official Raspberry Pi site:
-🔗 https://www.raspberrypi.com/software/
-* Download and install Raspberry Pi Imager (available for Windows, macOS, Ubuntu).
+---
 
-<br>
-<br>
+## 🪄 Step 1 — Download Raspberry Pi Imager
 
-💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
-* Launch Raspberry Pi Imager.
-* Click “Choose Device” → select Raspberry Pi 5.
-* Click “Choose OS” → select: Raspberry Pi OS (64-bit)
-* Click “Choose Storage” → pick your microSD card.
-* Click the gear icon (bottom right) to open advanced settings, where you can:
-> Enable SSH (useful for headless setup)
-Set a hostname
-Configure Wi-Fi (SSID, password, country)
-Set a username and password
-Choose locale/time zone/keyboard layout
-* Click Save → then Write, Wait a few minutes for the process to complete.
+1. Go to the official Raspberry Pi site:  
+   🔗 [https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
+2. Download and install **Raspberry Pi Imager** for your operating system (Windows, macOS, or Ubuntu).
 
-🧠 Step 3 — Boot the Raspberry Pi 5
-Insert the microSD card into the Pi’s card slot.
-Connect the monitor, keyboard, mouse, and power cable.
-Power on your Pi.
-It will boot into the initial setup wizard if it’s your first time.
+---
 
-Follow the on-screen steps:
-Set up language and region
-Connect to Wi-Fi
-Update the system when prompted
+## 💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
 
-🧱 Step 4 — Update the System
+1. Launch **Raspberry Pi Imager**.
+2. Click **“Choose Device”** → select **Raspberry Pi 5**.
+3. Click **“Choose OS”** → select  
+   `Raspberry Pi OS (64-bit)` *(Bookworm, recommended)*  
+   *(You can also pick “Other” → “Raspberry Pi OS (Legacy)” for older setups.)*
+4. Click **“Choose Storage”** → select your microSD card.
+5. Click the ⚙️ **settings icon** (bottom right) to open **advanced settings**:
+   - Enable **SSH** (optional, for remote access)
+   - Set a **hostname**
+   - Configure **Wi-Fi** (SSID, password, country)
+   - Set a **username and password**
+   - Choose **locale/time zone/keyboard layout**
+6. Click **Save** → then **Write**.  
+   Wait a few minutes for the flashing process to complete.
 
-Once you’re on the desktop (or connected via SSH), open a terminal and run:
+---
 
+## 🧠 Step 3 — Boot the Raspberry Pi 5
+
+1. Insert the **microSD card** into your Raspberry Pi 5.
+2. Connect the **monitor**, **keyboard**, **mouse**, and **power cable**.
+3. Power on your Pi.  
+   It will boot into the **initial setup wizard** if this is your first boot.
+4. Follow the on-screen setup:
+   - Select **language and region**
+   - Connect to **Wi-Fi**
+   - Allow the system to **update** when prompted
+
+---
+
+## 🧱 Step 4 — Update the System
+
+Once you reach the desktop or connect via SSH, open a terminal and run:
+
+```bash
 sudo apt update && sudo apt full-upgrade -y
 sudo reboot
-
-
-This ensures you’re on the latest kernel and firmware optimized for the Pi 5.
-
-🧩 Enable Recommended Features
-Enable the Camera or I2C, SPI, VNC.
-sudo raspi-config
-
-Then navigate to:
-Interface Options → enable what you need (camera, I2C, SPI, etc.)
-
-⚡ Performance Tips for Raspberry Pi 5
-Use a USB 3.0 SSD instead of microSD for faster storage (supported natively on Pi 5).
-Add a fan or active cooler — the Pi 5 runs hotter than previous models.
-
 
 # 🧠 TARS Software Installation
