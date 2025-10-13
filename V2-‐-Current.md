@@ -254,7 +254,7 @@
 <br>
 
 
-# Tools
+# 🛠️ Tools
 
 <html>
 <body>
@@ -306,4 +306,4 @@
 <br>
 <br>
 
-# Raspberry pi OS Installation
+# 💻 Raspberry Pi OS Installation
