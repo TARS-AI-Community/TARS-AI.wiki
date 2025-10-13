@@ -309,17 +309,17 @@
 # 💻 Raspberry Pi OS Installation
 
 ## What You’ll Need:
-Raspberry Pi 5
-microSD card (16 GB minimum, 32 GB+ recommended)
-microSD card reader for your computer
-HDMI cable with micro HD + monitor
-Keyboard and mouse
-USB-C power supply (27 W official recommended)
+* Raspberry Pi 5
+* microSD card (16 GB minimum, 32 GB+ recommended)
+* microSD card reader for your computer
+* HDMI cable with micro HD + monitor
+* Keyboard and mouse
+* USB-C power supply (27 W official recommended)
 
 🪄 Step 1 — Download Raspberry Pi Imager
-On your computer, go to the official Raspberry Pi site:
+* On your computer, go to the official Raspberry Pi site:
 🔗 https://www.raspberrypi.com/software/
-Download and install Raspberry Pi Imager (available for Windows, macOS, Ubuntu).
+* Download and install Raspberry Pi Imager (available for Windows, macOS, Ubuntu).
 
 💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
 Launch Raspberry Pi Imager.
