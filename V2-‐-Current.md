@@ -319,7 +319,7 @@
 
 <br>
 
-Step 1 — Download Raspberry Pi Imager
+⬇️ Step 1 — Download Raspberry Pi Imager
 1. Go to the official Raspberry Pi site:  
    🔗 [https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
 2. Download and install **Raspberry Pi Imager** for your operating system (Windows, macOS, or Ubuntu).
@@ -343,7 +343,7 @@ Step 1 — Download Raspberry Pi Imager
 
 <br>
 
-🧠 Step 3 — Boot the Raspberry Pi 5
+🔌 Step 3 — Boot the Raspberry Pi 5
 
 1. Insert the **microSD card** into your Raspberry Pi 5.
 2. Connect the **monitor**, **keyboard**, **mouse**.
@@ -351,17 +351,25 @@ Step 1 — Download Raspberry Pi Imager
 
 <br>
 
-🧱 Step 4 — Update the System
+🔄 Step 4 — Update the System
 
 Once you reach the desktop or connect via SSH, open a terminal and run:
-
 ```bash 
 sudo apt update && sudo apt full-upgrade -y 
 sudo reboot
 ```
-
-
 This ensures you’re running the latest kernel and firmware optimized for Raspberry Pi 5.
+
+<br>
+
+🧩 Optional — Enable Interfaces
+
+If you need to enable interfaces like camera, I2C, or SPI, run:
+```bash
+sudo raspi-config
+```
+
+Then navigate to Enable the Camera, I2C, SPI, VNC.
 
 
 ***
