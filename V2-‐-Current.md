@@ -452,6 +452,21 @@ nano .env
 
 OpenAI is not free but it is also not expensive, Elevenlabs has a free tier and usually is enough for normal use, there are other free options in the software that can be used for free too.
 
+<br>
+<br>
+
+▶️ Step 3 - Run the Program
+- From the TARS-AI folder, navigate to the software source directory:
+```bash
+cd src/
+```
+
+- Start the TARS-AI assistant:
+```bash
+python app.py
+```
+
+Note that while the program will run if there was no errors in the previous steps, a microphone and a way to output sound is required to interact with it. For now, you can use an USB microphone and something like bluetooth speakers if you want to test the Software while you are building the rest of the Robot.
 
 ***
 <br>
@@ -463,8 +478,9 @@ OpenAI is not free but it is also not expensive, Elevenlabs has a free tier and 
 
 For the next steps, please reference the [Assembly Instruction PDF Manual](https://github.com/TARS-AI-Community/TARS-AI/blob/V2/Documentation/assembly%20instructions.pdf) and the [Wiring Guide](https://github.com/TARS-AI-Community/TARS-AI/blob/V2/Documentation/wiring_diagram.svg) located in the documentation folder in the repo
 
+Need help? Join our Discord community and get support from other members!
+[TARS-AI Discord](https://discord.com/invite/AmE2Gv9EUt)
 
-***
 <br>
 <br>
 <br>
