@@ -62,7 +62,7 @@ As we continue to build and expand upon the TARS project, below are the guidelin
 These guidelines ensure that the TARS project respects the intellectual property of the original creators while fostering a collaborative and innovative community. Let’s work together to keep this project thriving and inspiring!
 
 
-## Quick Links
+## Media
 <p align="center">
     <a href="https://discord.gg/AmE2Gv9EUt">
       <img alt="Discord Invitation Link" src="https://img.shields.io/discord/1311295890182508605" align="center" />
