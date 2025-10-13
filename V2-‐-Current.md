@@ -325,7 +325,7 @@ Step 1 — Download Raspberry Pi Imager
 
 
 💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
-<hr>
+<hr></hr>
 1. Launch **Raspberry Pi Imager**.
 2. Click **“Choose Device”** → select **Raspberry Pi 5**.
 3. Click **“Choose OS”** → select `Raspberry Pi OS (64-bit)` 
