@@ -317,15 +317,17 @@
 - **USB-C power supply** (27 W official recommended)
 - *(Optional)* Ethernet cable or Wi-Fi access
 
+<br>
 
 Step 1 — Download Raspberry Pi Imager
 1. Go to the official Raspberry Pi site:  
    🔗 [https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
 2. Download and install **Raspberry Pi Imager** for your operating system (Windows, macOS, or Ubuntu).
 
+<br>
 
 💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
-<hr></hr>
+
 1. Launch **Raspberry Pi Imager**.
 2. Click **“Choose Device”** → select **Raspberry Pi 5**.
 3. Click **“Choose OS”** → select `Raspberry Pi OS (64-bit)` 
@@ -339,6 +341,7 @@ Step 1 — Download Raspberry Pi Imager
 6. Click **Save** → then **Write**.  
    Wait a few minutes for the flashing process to complete.
 
+<br>
 
 🧠 Step 3 — Boot the Raspberry Pi 5
 
@@ -351,6 +354,7 @@ Step 1 — Download Raspberry Pi Imager
    - Connect to **Wi-Fi**
    - Allow the system to **update** when prompted
 
+<br>
 
 🧱 Step 4 — Update the System
 
