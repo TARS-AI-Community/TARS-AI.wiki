@@ -464,7 +464,16 @@ OpenAI is not free but it is also not expensive, Elevenlabs has a free tier and 
 <br>
 <br>
 
-▶️ Step 3 - Run the Program
+📝 Step 3 - Configure the Program:
+- Open the `config.ini` file in the TARS-AI\src folder in a text editor and edit the options.
+```bash
+nano src\config.ini
+```
+
+<br>
+<br>
+
+▶️ Step 4 - Run the Program:
 - From the TARS-AI folder, navigate to the software source directory:
 ```bash
 cd src/
