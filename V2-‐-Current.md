@@ -502,7 +502,7 @@ Note that while the program will run if there was no errors in the previous step
 <br>
 
 # 🖨️ 3D Print calibration
-There is a calibration part that will help to confirm if your printer tolerance are ok.
+There is a [calibration part](https://github.com/TARS-AI-Community/TARS-AI/blob/V2/3d%20Printer%20Files/Tars%203D%20Calibration%20Tool.stl) that will help to confirm if your printer tolerance are ok.
 This part contains all the sizes used in the V2. The M3 hole should be the benchmark to make sure the horizontal and vertical sizes are the same. Most printers will print the vertical holes smaller than the horizontal ones. This is due to several factors, but the CAD is designed with the correct dimensions (and even a +0.2 mm tolerance added).  
 
 Everything should be a snug fit. If you are exerting too much pressure (example: difficulty screwing an M3 screw), then something might need to be adjusted on your printer.  
