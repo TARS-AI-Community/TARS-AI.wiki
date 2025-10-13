@@ -430,4 +430,33 @@ chmod a+x Install.sh
 sudo ./Install.sh
 ```
 
+<br>
+<br>
+
+🔑 Step 2 — Configure API Keys
+
+To enable **LLM** and **TTS** functionality, you need to configure your API keys.
+- Open the `.env` file in a text editor and replace the placeholders with your valid API keys:
+
+```bash
+# LLM API KEY
+OPENAI_API_KEY=""
+DEEPINFRA_API_KEY=""
+OOBA_API_KEY=""
+TABBY_API_KEY=""
+
+# STT
+PICOVOICE_API_KEY=""
+
+# TTS API KEY
+AZURE_API_KEY=""
+ELEVENLABS_API_KEY=""
+
+# DISCORD TOKEN
+DISCORD_TOKEN=""
+
+# HOME ASSISTANT TOKEN
+HA_TOKEN=""
+```
+
 
