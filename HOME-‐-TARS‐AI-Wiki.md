@@ -9,7 +9,7 @@ TARS-AI is a project aimed at recreating the TARS robot from the movie Interstel
 To get started with the TARS-AI project, please refer to the following pages referencing the version you want to build:
 Versions represent a major overhaul of the Hardware and Software and are technically not compatible between each others. Reference the same branch name for the correct code to use. 
 
-* [V1 | - **Archived** First version, Using TPU for the joints](./V1)
+* [V1 | - **Archived** - First version, Using TPU for the joints](./V1)
 * [V2 | - **Current** - Working arms, Improved UI](./V2-‐-Current)
 * [V3 | - **Soon** - More room in the Torso, Each leg is independant](./V3)
 
