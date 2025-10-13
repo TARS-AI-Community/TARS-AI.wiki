@@ -407,7 +407,7 @@ Then navigate to Enable the Camera, I2C, SPI, VNC.
 
 1. Open a terminal on your Raspberry Pi.
 2. Install Python venv (if not already installed) and clone the repository:
-```bash
+```console
 sudo apt install python3-venv -y
 ```
 ```bash
