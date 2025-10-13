@@ -28,6 +28,10 @@ Inspirations + Credits to:
 - [@gptars](https://www.youtube.com/@gptars)
 - [@poboisvert](https://github.com/poboisvert/GPTARS_Interstellar)
 - [@Expl0dingCat](https://github.com/Expl0dingCat/Ame) 
+- [@pyrater](https://github.com/pyrater)
+- [@alexW](https://github.com/alexander-wang03)
+- [@latisha](https://github.com/latishab)
+- [@atomikspace](https://github.com/atomikspace)
 
 ## Attribution
 ### TARS Project Attribution Guidelines
