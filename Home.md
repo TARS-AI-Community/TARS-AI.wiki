@@ -13,7 +13,7 @@ To get started with the TARS-AI project, please refer to the following pages ref
 Versions represent a major overhaul of the Hardware and Software, 
 
 * [V1 - First version, Using TPU for the joints](./V1)
-* [V2 - **Current** Working arms, Improved UI](./V2)
+* [V2 - ### ## **Current** Working arms, Improved UI](./V2)
 * [V3 - **Soon** More room in the Torso, Each leg is independant](./V3)
 * License
 * Contributing
