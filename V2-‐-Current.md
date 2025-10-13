@@ -523,6 +523,10 @@ Print it in this orientation and add support for the hole underneath.
 
 <img width="446" height="236" alt="image" src="https://github.com/user-attachments/assets/fee2b402-c119-4520-94c5-54a54566627b" />
 
+***
+<br>
+<br>
+<br>
 
 # 🛠️ Assembly instructions
 
