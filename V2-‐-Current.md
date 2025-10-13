@@ -1,6 +1,4 @@
-# Hardware Requirements
-
-
+# Components Required
 <html>
 <body>
 <table cellspacing="0" border="0">
