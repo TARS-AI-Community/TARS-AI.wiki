@@ -308,5 +308,67 @@
 
 # 💻 Raspberry Pi OS Installation
 
+## What You’ll Need:
+Raspberry Pi 5
+microSD card (16 GB minimum, 32 GB+ recommended)
+microSD card reader for your computer
+HDMI cable with micro HD + monitor
+Keyboard and mouse
+USB-C power supply (27 W official recommended)
+
+## 🪄 Step 1 — Download Raspberry Pi Imager
+On your computer, go to the official Raspberry Pi site:
+🔗 https://www.raspberrypi.com/software/
+Download and install Raspberry Pi Imager (available for Windows, macOS, Ubuntu).
+
+## 💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
+Launch Raspberry Pi Imager.
+Click “Choose Device” → select Raspberry Pi 5.
+Click “Choose OS” → select:
+Raspberry Pi OS (64-bit) → (Recommended, Bookworm release)
+(You can also select “Other” → “Raspberry Pi OS (Legacy)” for older setups.)
+Click “Choose Storage” → pick your microSD card.
+Click the gear icon (bottom right) to open advanced settings, where you can:
+Enable SSH (useful for headless setup)
+Set a hostname
+Configure Wi-Fi (SSID, password, country)
+Set a username and password
+Choose locale/time zone/keyboard layout
+
+Click Save → then Write.
+Wait a few minutes for the process to complete.
+
+## 🧠 Step 3 — Boot the Raspberry Pi 5
+Insert the microSD card into the Pi’s card slot.
+Connect the monitor, keyboard, mouse, and power cable.
+Power on your Pi.
+It will boot into the initial setup wizard if it’s your first time.
+
+Follow the on-screen steps:
+Set up language and region
+Connect to Wi-Fi
+Update the system when prompted
+
+## 🧱 Step 4 — Update the System
+
+Once you’re on the desktop (or connected via SSH), open a terminal and run:
+
+sudo apt update && sudo apt full-upgrade -y
+sudo reboot
+
+
+This ensures you’re on the latest kernel and firmware optimized for the Pi 5.
+
+## 🧩 Enable Recommended Features
+Enable the Camera or I2C, SPI, VNC.
+sudo raspi-config
+
+Then navigate to:
+Interface Options → enable what you need (camera, I2C, SPI, etc.)
+
+⚡ Performance Tips for Raspberry Pi 5
+Use a USB 3.0 SSD instead of microSD for faster storage (supported natively on Pi 5).
+Add a fan or active cooler — the Pi 5 runs hotter than previous models.
+
 
 # 🧠 TARS Software Installation
