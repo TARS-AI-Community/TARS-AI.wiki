@@ -1,5 +1,4 @@
 # Hardware Requirements
-<!DOCTYPE html>
 
 
 <html>
@@ -248,7 +247,52 @@
 		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Liberation Serif"><a href="https://a.co/d/3DNMAdv">Buy&nbsp;(US)</a></font></td>
 	</tr>
 </table>
-<!-- ************************************************************************** -->
 </body>
-
 </html>
+
+
+<html>
+<body>
+<table cellspacing="0" border="0">
+	<colgroup width="264"></colgroup>
+	<colgroup width="1152"></colgroup>
+	<colgroup width="175"></colgroup>
+	<tr>
+		<td height="26" align="center" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Tool&quot;}"><b><font face="Liberation Serif">Tool</font></b></td>
+		<td align="center" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Description&quot;}"><b><font face="Liberation Serif">Description</font></b></td>
+		<td align="center" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Required&quot;}"><b><font face="Liberation Serif">Required</font></b></td>
+	</tr>
+	<tr>
+		<td height="202" align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Soldering Kit&quot;}"><font face="Liberation Serif">Soldering Kit</font></td>
+		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;For soldering electrical connections and heat inserts. Includes: Solder, Flux, and Soldering Iron.&quot;}"><font face="Liberation Serif">For soldering electrical connections and heat inserts. Includes: Solder, Flux, and Soldering Iron.</font></td>
+		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Yes&quot;}"><font face="Liberation Serif">Yes</font></td>
+	</tr>
+	<tr>
+		<td height="70" align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Wire Stripper\/Cutter Tool&quot;}"><font face="Liberation Serif">Wire Stripper/Cutter Tool</font></td>
+		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;For preparing wires and cables.&quot;}"><font face="Liberation Serif">For preparing wires and cables.</font></td>
+		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Yes&quot;}"><font face="Liberation Serif">Yes</font></td>
+	</tr>
+	<tr>
+		<td height="70" align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Small Phillips + Flathead Screwdriver&quot;}"><font face="Liberation Serif">Small Phillips + Flathead Screwdriver</font></td>
+		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;For assembly of components.&quot;}"><font face="Liberation Serif">For assembly of components.</font></td>
+		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Yes&quot;}"><font face="Liberation Serif">Yes</font></td>
+	</tr>
+	<tr>
+		<td height="158" align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Hacksaw with 24–32 TPI bi-metal blade&quot;}"><font face="Liberation Serif">Hacksaw with 24–32 TPI bi-metal blade</font></td>
+		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;For cutting threaded rods.\n*ALTERNATIVE: Dremel with cutting wheel, Angle grinder, etc.&quot;}"><font face="Liberation Serif">For cutting threaded rods.<br>*ALTERNATIVE: Dremel with cutting wheel, Angle grinder, etc.</font></td>
+		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Yes&quot;}"><font face="Liberation Serif">Yes</font></td>
+	</tr>
+	<tr>
+		<td height="70" align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Flush Cutters&quot;}"><font face="Liberation Serif">Flush Cutters</font></td>
+		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;For clean cuts and part modification.&quot;}"><font face="Liberation Serif">For clean cuts and part modification.</font></td>
+		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Recommended&quot;}"><font face="Liberation Serif">Recommended</font></td>
+	</tr>
+	<tr>
+		<td height="92" align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Narrow Pliers&quot;}"><font face="Liberation Serif">Narrow Pliers</font></td>
+		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;For holding and manipulating small parts.&quot;}"><font face="Liberation Serif">For holding and manipulating small parts.</font></td>
+		<td align="left" data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Recommended&quot;}"><font face="Liberation Serif">Recommended</font></td>
+	</tr>
+</table>
+</body>
+</html>
+
