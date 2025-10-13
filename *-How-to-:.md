@@ -1,40 +1,35 @@
-# VNC (raspberry pi remote)
+# Connecting to Raspberry Pi via VNC
 Step 1: Enable VNC on the Raspberry Pi
-1. Open a terminal on your Pi, or use the desktop interface.
-2. Run the Raspberry Pi configuration tool:
-   ```bash
-   sudo raspi-config
-   ```
-Navigate:
+- Open a terminal on your Pi, or use the desktop interface.
 
-```graphql
-Copy code
-Interface Options → VNC → Yes
+- Run the Raspberry Pi configuration tool:
+```
+sudo raspi-config
+```
+
+- Navigate:
+   - Interface Options → VNC → Yes
+
 Exit raspi-config and reboot if prompted:
-```
-```bash
 sudo reboot
-```
+
 Step 2: Check the Raspberry Pi IP address
 In a terminal, type:
-
-```bash
 hostname -I
-```
-This will give you an IP address like 192.168.1.42.
+This will give you an IP address like 192.168.1.42
 
 Step 3: Install VNC Viewer on your computer
-Download VNC Viewer for your OS (Windows, macOS, Linux).
+
+Download VNC Viewer for your OS (Windows, macOS, Linux) from https://www.realvnc.com/en/connect/download/viewer/
 
 Install it.
 
 Step 4: Connect to your Raspberry Pi
+
 Open VNC Viewer on your computer.
 
-In the VNC Server field, type the IP address from Step 2, e.g.:
+In the VNC Server field, type the IP address from Step 2, e.g., 192.168.1.42
 
-Copy code
-192.168.1.42
 Click Connect.
 
 Enter your Raspberry Pi username and password (default: pi / raspberry unless changed).
