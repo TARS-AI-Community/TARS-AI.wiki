@@ -61,6 +61,7 @@ As we continue to build and expand upon the TARS project, below are the guidelin
 
 These guidelines ensure that the TARS project respects the intellectual property of the original creators while fostering a collaborative and innovative community. Let’s work together to keep this project thriving and inspiring!
 
+
 ## Quick Links
 <p align="center">
     <a href="https://discord.gg/AmE2Gv9EUt">
@@ -78,7 +79,8 @@ These guidelines ensure that the TARS project respects the intellectual property
     <a href="https://docs-tars-ai.vercel.app">
         <img src="https://img.shields.io/badge/Docs-grey?style=flat-square&logo=readthedocs&logoColor=white" alt="Documentation" align="center" />
     </a>
-
 </p>
+
+
 
 
