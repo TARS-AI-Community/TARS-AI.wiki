@@ -447,7 +447,7 @@ sudo ./Install.sh
 To enable **LLM** and **TTS** functionality, you need to configure your API keys.
 - Open the `.env` file in the TARS-AI folder in a text editor and replace the placeholders with your valid API keys:
 ```
-nano .env
+sudo nano .env
 ```
 
 - **Get Your API Keys**
@@ -471,7 +471,7 @@ cd src/
 ```
 - Open the `config.ini` file in the TARS-AI\src folder in a text editor and edit the options.
 ```bash
-nano config.ini
+sudo nano config.ini
 ```
 
 <br>
