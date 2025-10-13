@@ -436,35 +436,19 @@ sudo ./Install.sh
 🔑 Step 2 — Configure API Keys
 
 To enable **LLM** and **TTS** functionality, you need to configure your API keys.
-- Open the `.env` file in a text editor and replace the placeholders with your valid API keys:
-
-```bash
-# LLM API KEY
-OPENAI_API_KEY=""
-DEEPINFRA_API_KEY=""
-OOBA_API_KEY=""
-TABBY_API_KEY=""
-
-# STT
-PICOVOICE_API_KEY=""
-
-# TTS API KEY
-AZURE_API_KEY=""
-ELEVENLABS_API_KEY=""
-
-# DISCORD TOKEN
-DISCORD_TOKEN=""
-
-# HOME ASSISTANT TOKEN
-HA_TOKEN=""
+- Open the `.env` file in the TARS-AI folder in a text editor and replace the placeholders with your valid API keys:
+```from the terminal in the TARS-AI folder
+nano .env.ini
 ```
-Get Your API Keys 
-- Required:
-- [OpenAI API Key](https://www.youtube.com/watch?v=OB99E7Y1cMA)
 
-- Recommended:
-- [Elevenlabs API Key](https://elevenlabs.io/app/developers/api-keys)
-- [Picovoice](https://picovoice.ai)
+- Get Your API Keys 
+Required:
+   [OpenAI API Key](https://www.youtube.com/watch?v=OB99E7Y1cMA)
+
+Recommended:
+   [Elevenlabs API Key](https://elevenlabs.io/app/developers/api-keys)
+   [Picovoice](https://picovoice.ai)
 
 OpenAI is not free but it is also not expensive, Elevenlabs has a free tier and usually is enough for normal use, there are other free options in the software that can be used for free too.
+
 
