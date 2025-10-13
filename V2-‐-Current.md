@@ -346,13 +346,8 @@ Step 1 — Download Raspberry Pi Imager
 🧠 Step 3 — Boot the Raspberry Pi 5
 
 1. Insert the **microSD card** into your Raspberry Pi 5.
-2. Connect the **monitor**, **keyboard**, **mouse**, and **power cable**.
-3. Power on your Pi.  
-   It will boot into the **initial setup wizard** if this is your first boot.
-4. Follow the on-screen setup:
-   - Select **language and region**
-   - Connect to **Wi-Fi**
-   - Allow the system to **update** when prompted
+2. Connect the **monitor**, **keyboard**, **mouse**.
+3. Connect the **power cable**
 
 <br>
 
@@ -363,7 +358,10 @@ Once you reach the desktop or connect via SSH, open a terminal and run:
 ```bash 
 sudo apt update && sudo apt full-upgrade -y 
 sudo reboot
+```
 
+
+This ensures you’re running the latest kernel and firmware optimized for Raspberry Pi 5.
 
 
 ***
