@@ -478,16 +478,15 @@ sudo nano config.ini
 <br>
 
 ▶️ Step 4 - Run the Program:
-- From the TARS-AI folder, Activate the Virtual Environment:
-```bash
-source .venv/bin/activate
-```
-
-- Navigate to the software source directory:
+- From the TARS-AI folder, Navigate to the software source directory:
 ```bash
 cd src/
 ```
-
+- Activate the Virtual Environment, the virtual environment must be activated each time you want to start the program:
+```bash
+source .venv/bin/activate
+```
+- you should now see `(.venv)` in your terminal shell prompt:
 - Start the TARS-AI assistant:
 ```bash
 python app.py
