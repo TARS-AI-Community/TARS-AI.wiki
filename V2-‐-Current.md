@@ -458,5 +458,13 @@ DISCORD_TOKEN=""
 # HOME ASSISTANT TOKEN
 HA_TOKEN=""
 ```
+Get Your API Keys 
+- Required:
+- [OpenAI API Key](https://www.youtube.com/watch?v=OB99E7Y1cMA)
 
+- Recommended:
+- [Elevenlabs API Key](https://elevenlabs.io/app/developers/api-keys)
+- [Picovoice](https://picovoice.ai)
+
+OpenAI is not free but it is also not expensive, Elevenlabs has a free tier and usually is enough for normal use, there are other free options in the software that can be used for free too.
 
