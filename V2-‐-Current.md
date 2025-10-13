@@ -453,3 +453,7 @@ nano .env
 OpenAI is not free but it is also not expensive, Elevenlabs has a free tier and usually is enough for normal use, there are other free options in the software that can be used for free too.
 
 
+# 🔧 Assembly instructions
+
+Please reference the [Assembly Instruction PDF Manual](https://github.com/TARS-AI-Community/TARS-AI/blob/V2/Documentation/assembly%20instructions.pdf) and the [Wiring Guide](https://github.com/TARS-AI-Community/TARS-AI/blob/V2/Documentation/wiring_diagram.svg) located in the documentation folder in the repo
+
