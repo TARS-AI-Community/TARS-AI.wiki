@@ -322,11 +322,11 @@
 - **Active Cooler**
 - **microSD card** (16 GB minimum, 32 GB+ recommended)
 - **microSD card reader** for your computer
-- **HDMI cable + monitor**
+- **HDMI cable + Micro HDMI adapter + monitor**
 - **Keyboard and mouse**
 - **USB-C power supply** (27 W official recommended)
 
-Before anything else, install the active cooler on the raspberry pi.
+Before anything else, install the active cooler on the raspberry pi. Connecting to a monitor is optional if you know how to SSH to do all of the rest of the installation.
 
 <br>
 <br>
