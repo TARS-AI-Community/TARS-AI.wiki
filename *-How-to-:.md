@@ -37,4 +37,4 @@ You should now see your Raspberry Pi desktop remotely.
 Step 5 (Optional): Set a Static IP
 - For easier repeated connections, configure a static IP for your Raspberry Pi in your router, so it doesn’t change after reboot.
 
-Tip: Make sure your Pi and computer are on the same network. To connect over the internet, you’d need port forwarding or RealVNC’s cloud service.
+Tip: Make sure your Pi and computer are on the same network. To connect over the internet, you’d need port forwarding or RealVNC’s cloud service or you can use the new Raspberry pi Connect feature.
