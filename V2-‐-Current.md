@@ -309,7 +309,6 @@
 # 💻 Raspberry Pi OS Installation
 
 🧩 What You’ll Need
-
 - **Raspberry Pi 5**
 - **microSD card** (16 GB minimum, 32 GB+ recommended)
 - **microSD card reader** for your computer
@@ -319,20 +318,17 @@
 - *(Optional)* Ethernet cable or Wi-Fi access
 
 
-🪄 Step 1 — Download Raspberry Pi Imager
-
+Step 1 — Download Raspberry Pi Imager
 1. Go to the official Raspberry Pi site:  
    🔗 [https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
 2. Download and install **Raspberry Pi Imager** for your operating system (Windows, macOS, or Ubuntu).
 
 
 💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
-
+<hr>
 1. Launch **Raspberry Pi Imager**.
 2. Click **“Choose Device”** → select **Raspberry Pi 5**.
-3. Click **“Choose OS”** → select  
-   `Raspberry Pi OS (64-bit)` *(Bookworm, recommended)*  
-   *(You can also pick “Other” → “Raspberry Pi OS (Legacy)” for older setups.)*
+3. Click **“Choose OS”** → select `Raspberry Pi OS (64-bit)` 
 4. Click **“Choose Storage”** → select your microSD card.
 5. Click the ⚙️ **settings icon** (bottom right) to open **advanced settings**:
    - Enable **SSH** (optional, for remote access)
