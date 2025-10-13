@@ -12,6 +12,8 @@ Welcome to the TARS-AI Wiki! This Wiki provides detailed information about TARS-
 * Additional Resources
 * Attribution
 
+## V2
+
 ## Introduction
 TARS-AI is a project aimed at recreating the TARS robot from the movie Interstellar. This project includes AI functionalities and servo-driven movements, making it a fascinating intersection of robotics and artificial intelligence.
 
