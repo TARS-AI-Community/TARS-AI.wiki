@@ -76,9 +76,6 @@ These guidelines ensure that the TARS project respects the intellectual property
     <a href="https://www.tiktok.com/@tars.ai.py">
         <img src="https://img.shields.io/badge/TikTok-black?style=flat-square&logo=tiktok&logoColor=white" alt="TikTok" align="center" />   
     </a>
-    <a href="https://docs-tars-ai.vercel.app">
-        <img src="https://img.shields.io/badge/Docs-grey?style=flat-square&logo=readthedocs&logoColor=white" alt="Documentation" align="center" />
-    </a>
 </p>
 
 
