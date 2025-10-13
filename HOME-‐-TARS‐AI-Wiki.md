@@ -16,9 +16,6 @@ Versions represent a major overhaul of the Hardware and Software and are technic
 ## Community and Support
 Join our community on Discord to discuss the project, ask questions, and get support from other TARS-AI enthusiasts.
 
-## Contributing
-We welcome contributions! Please see the [`CONTRIBUTING.md`](./CONTRIBUTING.md) page for more information on how to get involved.
-
 ## License
 This project is licensed under the [CC-BY-NU License](./LICENSE).
 
