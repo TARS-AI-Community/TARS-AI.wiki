@@ -316,12 +316,12 @@ HDMI cable with micro HD + monitor
 Keyboard and mouse
 USB-C power supply (27 W official recommended)
 
-## 🪄 Step 1 — Download Raspberry Pi Imager
+🪄 Step 1 — Download Raspberry Pi Imager
 On your computer, go to the official Raspberry Pi site:
 🔗 https://www.raspberrypi.com/software/
 Download and install Raspberry Pi Imager (available for Windows, macOS, Ubuntu).
 
-## 💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
+💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
 Launch Raspberry Pi Imager.
 Click “Choose Device” → select Raspberry Pi 5.
 Click “Choose OS” → select:
@@ -338,7 +338,7 @@ Choose locale/time zone/keyboard layout
 Click Save → then Write.
 Wait a few minutes for the process to complete.
 
-## 🧠 Step 3 — Boot the Raspberry Pi 5
+🧠 Step 3 — Boot the Raspberry Pi 5
 Insert the microSD card into the Pi’s card slot.
 Connect the monitor, keyboard, mouse, and power cable.
 Power on your Pi.
@@ -349,7 +349,7 @@ Set up language and region
 Connect to Wi-Fi
 Update the system when prompted
 
-## 🧱 Step 4 — Update the System
+🧱 Step 4 — Update the System
 
 Once you’re on the desktop (or connected via SSH), open a terminal and run:
 
@@ -359,7 +359,7 @@ sudo reboot
 
 This ensures you’re on the latest kernel and firmware optimized for the Pi 5.
 
-## 🧩 Enable Recommended Features
+🧩 Enable Recommended Features
 Enable the Camera or I2C, SPI, VNC.
 sudo raspi-config
 
