@@ -1,5 +1,3 @@
-# Software Stack
-
 [![GPTARS Software Demo](https://img.youtube.com/vi/4YObs8BV3Mc/0.jpg)](https://www.youtube.com/watch?v=4YObs8BV3Mc)
 
 - **LLM**: Choice of:
