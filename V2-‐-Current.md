@@ -307,3 +307,6 @@
 <br>
 
 # 💻 Raspberry Pi OS Installation
+
+
+# 🧠 TARS Software and Configuration
