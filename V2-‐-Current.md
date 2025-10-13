@@ -1,4 +1,5 @@
 # ⚙️ Components Required
+<!DOCTYPE html>
 
 <html>
 <body>
@@ -115,10 +116,10 @@
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://a.co/d/76Z8fev">Buy&nbsp;(US)</a></font></td>
 	</tr>
 	<tr>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;18 Gauge 2 Conductor Parallel Wire&quot;}"><font face="Times New Roman">18 Gauge 2 Conductor Parallel Wire</font></td>
+		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;20 Gauge 2 Conductor Parallel Wire&quot;}"><font face="Times New Roman">20 Gauge 2 Conductor Parallel Wire</font></td>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Parallel power wiring. ~200cm&quot;}"><font face="Times New Roman">Parallel power wiring. ~200cm</font></td>
 		<td align="right" valign=bottom sdval="1" sdnum="4105;"><font face="Times New Roman">1</font></td>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://a.co/d/aZW2UDi">Buy&nbsp;(US)</a></font></td>
+		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://www.amazon.com/Silicone-Electrical-Core-Flexible-Strands/dp/B0B9JCXN9M">Buy&nbsp;(US)</a></font></td>
 	</tr>
 	<tr>
 		<td rowspan=4 height="182" align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Servo Motors&quot;}"><b><font face="Times New Roman">Servo Motors</font></b></td>
@@ -255,6 +256,7 @@
 </body>
 
 </html>
+
 
 
 ***
