@@ -3,22 +3,6 @@
 <!DOCTYPE html>
 
 <html>
-<head>
-	
-	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
-	<title></title>
-	<meta name="generator" content="LibreOffice 25.2.5.2 (Windows)"/>
-	<meta name="created" content="2025-10-13T10:33:31.493552700"/>
-	<meta name="changed" content="2025-10-13T10:52:24.914874600"/>
-	
-	<style type="text/css">
-		body,div,table,thead,tbody,tfoot,tr,th,td,p { font-family:"Liberation Sans"; font-size:x-small }
-		a.comment-indicator:hover + comment { background:#ffd; position:absolute; display:block; border:1px solid black; padding:0.5em;  } 
-		a.comment-indicator { background:red; display:inline-block; border:1px solid black; width:0.5em; height:0.5em;  } 
-		comment { display:none;  } 
-	</style>
-	
-</head>
 
 <body>
 <table cellspacing="0" border="0">
