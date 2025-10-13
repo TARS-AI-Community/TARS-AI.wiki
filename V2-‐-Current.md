@@ -478,7 +478,12 @@ sudo nano config.ini
 <br>
 
 ▶️ Step 4 - Run the Program:
-- From the TARS-AI folder, navigate to the software source directory:
+- From the TARS-AI folder, Activate the Virtual Environment:
+```bash
+source .venv/bin/activate
+```
+
+- Navigate to the software source directory:
 ```bash
 cd src/
 ```
