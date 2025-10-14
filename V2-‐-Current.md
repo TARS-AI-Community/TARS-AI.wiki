@@ -1,5 +1,4 @@
 # ⚙️ Components Required
-<!DOCTYPE html>
 
 <html>
 <body>
@@ -173,23 +172,11 @@
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://a.co/d/9yLM4VJ">Buy&nbsp;(US)</a></font></td>
 	</tr>
 	<tr>
-		<td rowspan=11 height="390" align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Hardware&quot;}"><b><font face="Times New Roman">Hardware</font></b></td>
+		<td rowspan=9 height="329" align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Hardware&quot;}"><b><font face="Times New Roman">Hardware</font></b></td>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;M3 Flat Head Assorted Screws&quot;}"><font face="Times New Roman">M3 Flat Head Assorted Screws</font></td>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Mounting screws for servos&quot;}"><font face="Times New Roman">Mounting screws for servos</font></td>
-		<td align="right" valign=bottom sdval="5" sdnum="4105;"><font face="Times New Roman">5</font></td>
+		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Screws needed to build the frame &quot;}"><font face="Times New Roman">Screws needed to build the frame </font></td>
+		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;2 kit&quot;}"><font face="Times New Roman">2 kit</font></td>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://a.co/d/0nQwJKW">Buy&nbsp;(US)</a></font></td>
-	</tr>
-	<tr>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;M2.5 Flat Head Assorted Screws&quot;}"><font face="Times New Roman">M2.5 Flat Head Assorted Screws</font></td>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Mounting screws for components&quot;}"><font face="Times New Roman">Mounting screws for components</font></td>
-		<td align="right" valign=bottom sdval="100" sdnum="4105;"><font face="Times New Roman">100</font></td>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://a.co/d/5KtMOV0">Buy&nbsp;(US)</a></font></td>
-	</tr>
-	<tr>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;M2.5 Heat Inserts (OPTIONAL)*&quot;}"><font face="Times New Roman">M2.5 Heat Inserts (OPTIONAL)*</font></td>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Metallic sleeves to create reusable screw threads in the plastic.\n*Requires soldering iron.&quot;}"><font face="Times New Roman">Metallic sleeves to create reusable screw threads in the plastic.<br>*Requires soldering iron.</font></td>
-		<td align="right" valign=bottom sdval="120" sdnum="4105;"><font face="Times New Roman">120</font></td>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://a.co/d/3ZJZQhx">Buy&nbsp;(US)</a></font></td>
 	</tr>
 	<tr>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;8x3mm Magnets&quot;}"><font face="Times New Roman">8x3mm Magnets</font></td>
@@ -249,13 +236,14 @@
 	<tr>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;M2.5 40mm Fastener Screws&quot;}"><font face="Times New Roman">M2.5 40mm Fastener Screws</font></td>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Used to secure Hailo HAT&quot;}"><font face="Times New Roman">Used to secure Hailo HAT</font></td>
-		<td align="right" valign=bottom sdval="4" sdnum="4105;"><font face="Times New Roman">4</font></td>
+		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;4 screws&quot;}"><font face="Times New Roman">4 screws</font></td>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://a.co/d/3DNMAdv">Buy&nbsp;(US)</a></font></td>
 	</tr>
 </table>
 </body>
 
 </html>
+
 
 
 
