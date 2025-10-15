@@ -1,4 +1,4 @@
-# Connecting to Raspberry Pi via VNC
+# 🖥️ Connecting to Raspberry Pi via VNC
 Step 1: Enable VNC on the Raspberry Pi
 - Open a terminal on your Pi, or use the desktop interface.
 
@@ -38,3 +38,6 @@ Step 5 (Optional): Set a Static IP
 - For easier repeated connections, configure a static IP for your Raspberry Pi in your router, so it doesn’t change after reboot.
 
 Tip: Make sure your Pi and computer are on the same network. To connect over the internet, you’d need port forwarding or RealVNC’s cloud service or you can use the new Raspberry pi Connect feature.
+
+# 🔒 SSH to the Raspberry Pi
+-- WIP
