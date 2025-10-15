@@ -1,4 +1,4 @@
-# 🖥️ Connecting to Raspberry Pi via VNC
+# 🖥️ Connecting to RPi via VNC
 Step 1: Enable VNC on the Raspberry Pi
 - Open a terminal on your Pi, or use the desktop interface.
 
@@ -15,7 +15,7 @@ sudo raspi-config
 sudo reboot
 ```
 
-Step 2: Check the Raspberry Pi IP address
+Step 2: Check the RPi IP address
 - In a terminal, type:
 ```
 hostname -I
