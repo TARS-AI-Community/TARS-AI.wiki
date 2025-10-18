@@ -426,7 +426,7 @@ chmod a+x Install.sh
 ```
 6. Run the installation:
 ```bash
-sudo ./Install.sh
+./Install.sh
 ```
 
 <br>
