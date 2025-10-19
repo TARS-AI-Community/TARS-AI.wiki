@@ -468,7 +468,7 @@ sudo nano config.ini
 <br>
 
 ▶️ Step 4 - Run the Program:
-- From the TARS-AI folder, Navigate to the software source directory:
+- From the TARS-AI folder:
 ```bash
 python App-Start.py
 ```
