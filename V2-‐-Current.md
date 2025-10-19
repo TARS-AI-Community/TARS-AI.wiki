@@ -470,6 +470,12 @@ sudo nano config.ini
 ▶️ Step 4 - Run the Program:
 - From the TARS-AI folder, Navigate to the software source directory:
 ```bash
+python App-Start.py
+```
+Or
+
+- From the TARS-AI folder, Navigate to the software source directory:
+```bash
 cd src/
 ```
 - Activate the Virtual Environment, the virtual environment must be activated each time you want to start the program:
