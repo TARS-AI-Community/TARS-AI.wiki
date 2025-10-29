@@ -61,7 +61,7 @@ ls /home
 
 Your username is the folder name listed there (usually the one you log in with). Replace `tars` with your username throughout this guide.
 
-## Step 1: Install Samba
+Step 1: Install Samba
 
 Run the following commands:
 
@@ -70,7 +70,7 @@ sudo apt update
 sudo apt install samba -y
 ```
 
-## Step 2: Prepare the Shared Folder
+Step 2: Prepare the Shared Folder
 
 Make sure your folder exists and is writable. Replace `tars` with your Pi username if different:
 
@@ -80,7 +80,7 @@ sudo chown -R tars:tars /home/tars/TARS-AI
 sudo chmod -R 0777 /home/tars/TARS-AI
 ```
 
-## Step 3: Configure Samba
+Step 3: Configure Samba
 
 Edit the main Samba configuration file:
 
@@ -105,13 +105,13 @@ force user = tars
 
 Save and exit (`Ctrl+O`, `Enter`, `Ctrl+X`)
 
-## Step 4: Restart Samba
+Step 4: Restart Samba
 
 ```bash
 sudo systemctl restart smbd
 ```
 
-## Step 5: Test the Share
+Step 5: Test the Share
 
 **On Windows:** Open File Explorer and type in the address bar:
 
