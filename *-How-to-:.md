@@ -33,21 +33,6 @@ ssh pi@192.168.1.100
 
 Type `yes` when asked about authenticity, then enter your password. You're now connected!
 
-**Optional: Passwordless Login with SSH Keys**
-
-Generate a key pair:
-
-```bash
-ssh-keygen -t ed25519
-```
-
-Copy your public key to the Pi:
-
-```bash
-ssh-copy-id [USERNAME]@[RASPBERRY_PI_IP]
-```
-
-Now you can connect without a password!
 
 ***
 <br>
