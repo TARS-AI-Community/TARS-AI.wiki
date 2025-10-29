@@ -2,7 +2,7 @@
 
 **SSH must be enabled on your Raspberry Pi:** Go to Preferences → Raspberry Pi Configuration → Interfaces → Enable SSH (or create an empty file named `ssh` in the boot partition).
 
-Step 1: Find Your Raspberry Pi's IP Address
+### ### Step 1: Find Your Raspberry Pi's IP Address
 
 From the Raspberry Pi itself, run:
 
