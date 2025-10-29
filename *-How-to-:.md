@@ -2,7 +2,7 @@
 
 **SSH must be enabled on your Raspberry Pi:** Go to Preferences → Raspberry Pi Configuration → Interfaces → Enable SSH (or create an empty file named `ssh` in the boot partition).
 
-### Step 1: Find Your Raspberry Pi's IP Address
+**Step 1: Find Your Raspberry Pi's IP Address**
 
 From the Raspberry Pi itself, run:
 
@@ -12,7 +12,7 @@ hostname -I
 
 Or check your router's admin page for connected devices.
 
-Step 2: Connect via SSH
+**Step 2: Connect via SSH**
 
 Open Terminal (macOS/Linux) or Command Prompt/PowerShell (Windows) and type:
 
@@ -29,11 +29,11 @@ ssh pi@192.168.1.100
 **Default username:** `pi` (or whatever you set during setup)
 **Default password:** `raspberry`
 
-First Connection
+**First Connection**
 
 Type `yes` when asked about authenticity, then enter your password. You're now connected!
 
-Optional: Passwordless Login with SSH Keys
+**Optional: Passwordless Login with SSH Keys**
 
 Generate a key pair:
 
