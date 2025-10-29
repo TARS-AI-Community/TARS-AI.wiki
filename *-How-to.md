@@ -89,7 +89,7 @@ Tip: Make sure your Pi and computer are on the same network. To connect over the
 
 This guide explains how to share a folder from your Raspberry Pi using Samba so that anyone on your local network can access it without a password and has full read/write permissions.
 
-**Note:** The examples below use the user `tars`, but your Raspberry Pi username may be different. To check your username, you can look at your home folder name:
+**Note:** This is assuming you have cloned the TARS-AI repo already and the examples below use the user `tars`, but your Raspberry Pi username may be different. To check your username, you can look at your home folder name:
 
 ```bash
 ls /home
@@ -111,7 +111,6 @@ sudo apt install samba -y
 Make sure your folder exists and is writable. Replace `tars` with your Pi username if different:
 
 ```bash
-sudo mkdir -p /home/tars/TARS-AI
 sudo chown -R tars:tars /home/tars/TARS-AI
 sudo chmod -R 0777 /home/tars/TARS-AI
 ```
