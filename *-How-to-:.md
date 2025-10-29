@@ -1,6 +1,53 @@
 # 🔒 SSH to the Raspberry Pi
--- WIP
 
+**SSH must be enabled on your Raspberry Pi:** Go to Preferences → Raspberry Pi Configuration → Interfaces → Enable SSH (or create an empty file named `ssh` in the boot partition).
+
+Step 1: Find Your Raspberry Pi's IP Address
+
+From the Raspberry Pi itself, run:
+
+```bash
+hostname -I
+```
+
+Or check your router's admin page for connected devices.
+
+Step 2: Connect via SSH
+
+Open Terminal (macOS/Linux) or Command Prompt/PowerShell (Windows) and type:
+
+```bash
+ssh [USERNAME]@[RASPBERRY_PI_IP]
+```
+
+Example (replace `pi` with your username if different):
+
+```bash
+ssh pi@192.168.1.100
+```
+
+**Default username:** `pi` (or whatever you set during setup)
+**Default password:** `raspberry`
+
+First Connection
+
+Type `yes` when asked about authenticity, then enter your password. You're now connected!
+
+## Optional: Passwordless Login with SSH Keys
+
+Generate a key pair:
+
+```bash
+ssh-keygen -t ed25519
+```
+
+Copy your public key to the Pi:
+
+```bash
+ssh-copy-id [USERNAME]@[RASPBERRY_PI_IP]
+```
+
+Now you can connect without a password!
 
 ***
 <br>
@@ -48,8 +95,12 @@ Step 5 (Optional): Set a Static IP
 
 Tip: Make sure your Pi and computer are on the same network. To connect over the internet, you’d need port forwarding or RealVNC’s cloud service or you can use the new Raspberry pi Connect feature.
 
+***
+<br>
+<br>
 
-# Sharing TARS-AI Folder on network
+
+# 💽 Sharing TARS-AI Folder on network
 
 This guide explains how to share a folder from your Raspberry Pi using Samba so that anyone on your local network can access it without a password and has full read/write permissions.
 
@@ -133,6 +184,5 @@ smb://[RASPBERRY_PI_IP]/TARS-AI
 smb://[RASPBERRY_PI_IP]/TARS-AI
 ```
 
-You should now be able to access, read, and write files without any password prompt!
 
 
