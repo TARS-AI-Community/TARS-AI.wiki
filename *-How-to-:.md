@@ -33,7 +33,7 @@ First Connection
 
 Type `yes` when asked about authenticity, then enter your password. You're now connected!
 
-## Optional: Passwordless Login with SSH Keys
+Optional: Passwordless Login with SSH Keys
 
 Generate a key pair:
 
