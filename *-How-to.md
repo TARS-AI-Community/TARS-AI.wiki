@@ -6,12 +6,13 @@ to install:
 ```bash
 sudo apt install code
 ```
+Once installed, you can open the TARS-AI folder within vscode.
 
 ***
 <br>
 <br>
 
-Once installed, you can open the TARS-AI folder within vscode.
+
 
 # 🔒 SSH to the Raspberry Pi
 
