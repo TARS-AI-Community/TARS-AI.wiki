@@ -1,3 +1,18 @@
+# <img src="https://code.visualstudio.com/assets/images/code-stable.png" width="20"/> Edit / View the code
+
+I recommend using vscode on the raspberry pi to view and edit the code, there are many useful extensions that can be added too.
+to install:
+
+```bash
+sudo apt install code
+```
+
+***
+<br>
+<br>
+
+Once installed, you can open the TARS-AI folder within vscode.
+
 # 🔒 SSH to the Raspberry Pi
 
 **SSH must be enabled on your Raspberry Pi:** Go to Preferences → Raspberry Pi Configuration → Interfaces → Enable SSH (or create an empty file named `ssh` in the boot partition).
