@@ -333,7 +333,7 @@ Before anything else, install the active cooler on the raspberry pi. Connecting 
 
 1. Launch **Raspberry Pi Imager**.
 2. Click **“Choose Device”** → select **Raspberry Pi 5**.
-3. Click **“Choose OS”** → select `Raspberry Pi OS (64-bit)`  USE BOOKWORM
+3. Click **“Choose OS”** → select `Raspberry Pi OS (64-bit)`  (Use Trixie)
 4. Click **“Choose Storage”** → select your microSD card.
 5. Click the ⚙️ **settings icon** (bottom right) to open **advanced settings**:
    - Enable **SSH** (optional, for remote access)
