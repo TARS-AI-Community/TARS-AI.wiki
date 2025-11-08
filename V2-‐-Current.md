@@ -524,6 +524,8 @@ Print it in this orientation and add support for the hole underneath.
 
 # 🛠️ Assembly instructions
 
+<img width="2354" height="1805" alt="figure" src="https://github.com/user-attachments/assets/df4f88f7-cfed-4661-8b48-2541ef7dfa8f" />
+
 For the next steps, please reference the [Assembly Instruction PDF Manual](https://github.com/TARS-AI-Community/TARS-AI/blob/V2/Documentation/assembly%20instructions.pdf) and the [Wiring Guide](https://github.com/TARS-AI-Community/TARS-AI/blob/V2/Documentation/wiring_diagram.svg) located in the documentation folder in the repo
 
 Need help? Join our Discord community and get support from other members!
