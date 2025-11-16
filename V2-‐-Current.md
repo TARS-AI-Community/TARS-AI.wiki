@@ -135,7 +135,7 @@
 	</tr>
 	<tr>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;MG90s Servos (OPTIONAL)*&quot;}"><font face="Times New Roman">MG90s Servos (OPTIONAL)*</font></td>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Servos for the forearms and hands.\n*For NO ARMS version&quot;}"><font face="Times New Roman">Servos for the forearms and hands.<br>*For NO ARMS version</font></td>
+		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Servos for the forearms and hands.}"><font face="Times New Roman">Servos for the forearms and hands.</font></td>
 		<td align="right" valign=bottom sdval="4" sdnum="4105;"><font face="Times New Roman">4</font></td>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://a.co/d/2ME6Dyk">Buy&nbsp;(US)</a></font></td>
 	</tr>
