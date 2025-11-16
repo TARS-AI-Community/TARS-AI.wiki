@@ -119,18 +119,11 @@
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Parallel power wiring. ~200cm&quot;}"><font face="Times New Roman">Parallel power wiring. ~200cm</font></td>
 		<td align="right" valign=bottom sdval="1" sdnum="4105;"><font face="Times New Roman">1</font></td>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://www.amazon.com/Silicone-Electrical-Core-Flexible-Strands/dp/B0B9JCXN9M">Buy&nbsp;(US)</a></font></td>
-	</tr>
-	<tr>
-		<td rowspan=4 height="182" align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Servo Motors&quot;}"><b><font face="Times New Roman">Servo Motors</font></b></td>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;LDX-227 Servos*&quot;}"><font face="Times New Roman">LDX-227 Servos*</font></td>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Main servos for body and legs.\n*ALTERNATIVE: MG996R Servos&quot;}"><font face="Times New Roman">Main servos for body and legs.<br>*ALTERNATIVE: MG996R Servos</font></td>
-		<td align="right" valign=bottom sdval="3" sdnum="4105;"><font face="Times New Roman">3</font></td>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://a.co/d/6Vvombc">Buy&nbsp;(US)</a></font></td>
-	</tr>
+	</tr>	
 	<tr>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;MG996R Servos&quot;}"><font face="Times New Roman">MG996R Servos</font></td>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Servos for the arms&quot;}"><font face="Times New Roman">Servos for the arms</font></td>
-		<td align="right" valign=bottom sdval="2" sdnum="4105;"><font face="Times New Roman">2</font></td>
+		<td align="right" valign=bottom sdval="2" sdnum="4105;"><font face="Times New Roman">5 (3 if not doing the arms)</font></td>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://a.co/d/9pYf3Ke">Buy&nbsp;(US)</a></font></td>
 	</tr>
 	<tr>
