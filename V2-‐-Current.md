@@ -399,6 +399,39 @@ Then navigate to Enable the Camera, I2C, SPI, VNC.
 <br>
 <br>
 
+# 🧠 Audio Hat Installation
+
+Step 1: Plug the Audio Hat on top of the Raspberry pi.
+
+Step 2: Clone the Driver Repo
+
+Open a terminal and run:
+```bash
+git clone https://github.com/ubopod/WM8960-Audio-HAT.git
+```
+```bash
+cd WM8960-Audio-HAT
+```
+
+Step 3: Install the Driver
+Run the installer script:
+```bash
+sudo ./install.sh
+```
+You may see an error like:
+
+This is expected — continue.
+
+Step 4. Reboot the Pi 
+```bash
+sudo reboot
+```
+
+***
+<br>
+<br>
+<br>
+
 
 # 🧠 TARS Software Installation
 
