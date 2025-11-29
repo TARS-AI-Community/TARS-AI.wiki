@@ -399,7 +399,7 @@ Then navigate to Enable the Camera, I2C, SPI, VNC.
 <br>
 <br>
 
-# 🧠 Audio Hat Installation
+# 🔊 Audio Hat Installation
 
 Step 1: Plug the Audio Hat on top of the Raspberry pi.
 
@@ -419,7 +419,7 @@ Run the installer script:
 sudo ./install.sh
 ```
 You may see an error like:
-
+<img width="560" height="68" alt="image" src="https://github.com/user-attachments/assets/fbbb0648-68b5-4ccd-9612-6b16f773f007" />
 This is expected — continue.
 
 Step 4. Reboot the Pi 
