@@ -427,6 +427,8 @@ Step 4. Reboot the Pi
 sudo reboot
 ```
 
+Note: The microphone works best when the recording volume is set slightly below 50% (use the icon in the top right corner to adjust)
+
 ***
 <br>
 <br>
