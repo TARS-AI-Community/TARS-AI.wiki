@@ -63,7 +63,7 @@
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;PCA9685 16-Channel PWM\/Servo Driver&quot;}"><font face="Times New Roman">PCA9685 16-Channel PWM/Servo Driver</font></td>
 		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;I2C interface for servo control&quot;}"><font face="Times New Roman">I2C interface for servo control</font></td>
 		<td align="right" valign=bottom sdval="1" sdnum="4105;"><font face="Times New Roman">1</font></td>
-		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://www.amazon.com/gp/product/B00EIB0U7A/">Buy&nbsp;(US)</a></font></td>
+		<td align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Buy&nbsp;(US)&quot;}"><font face="Times New Roman" color="#0000FF"><a href="https://www.amazon.com/Teyleten-Robot-PCA9685-Compatible-Raspberry/dp/B0CNVBWX2M/ref=sr_1_4?crid=FTL1FL4SVDY&dib=eyJ2IjoiMSJ9.gT2lJEJuGbufNYv_7D2DzeAEUtPAcnwF7VMpBJSn-VnxCKQtGlYnfOc1jqyRXACumlImlkyZwexzNs5NaF5ABq_G7SujEgJf0_VhcyALD-x_kXFKJ2WpI5MXITVjXi0Ppt8Pp2V5uSiz5Hp2bDWVcGSpSxcaXc-bsCcpBqf7E8510poqxzGZldvGmf0nkgyfmYyRX1u1g8BGKm7VYftIj8rOv2UXycBBviVsXQRiMg4.DnXT_PgcJ5QBfaxw7LhkkjrCEGKZL8OPbyVTxqcH4ko&dib_tag=se&keywords=pca9685&qid=1764615138&sprefix=pca9685%2Caps%2C125&sr=8-4/">Buy&nbsp;(US)</a></font></td>
 	</tr>
 	<tr>
 		<td rowspan=9 height="306" align="left" valign=bottom data-sheets-value="{ &quot;1&quot;: 2, &quot;2&quot;: &quot;Power Components&quot;}"><b><font face="Times New Roman">Power Components</font></b></td>
