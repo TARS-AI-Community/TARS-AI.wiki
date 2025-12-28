@@ -1,4 +1,4 @@
-- Work in progress...
+- Work in progress ** Do not reference just yet**
 
 # 🔌 Electronics Assembly
 
