@@ -1,5 +1,24 @@
 - Work in progress **Do not reference just yet, the code and 3d printed files have not been released yet**
 
+# 🖨️ 3D Printing Guide.
+
+- **Layer height:** 0.2 mm  
+- **Minimum walls:** 3  
+- **Top / Bottom layers:** 5  
+
+### Supports
+- Enable **automatic Tree supports** for all parts.  
+  Some areas require supports but can be hard to spot in the slicer preview.
+
+### Orientation
+- All parts are **pre-oriented**.  
+  It is strongly recommended to keep the same orientation and rotation, as the final aesthetics depend on it.
+
+### Calibration
+- Print the **calibration guide** first to verify your printer tolerances.  
+  All parts are designed with additional clearance to accommodate up to **±0.2 mm** dimensional deviation.
+
+
 # 🔌 Electronics Assembly
 
 ## Step 1: Install Core Components
