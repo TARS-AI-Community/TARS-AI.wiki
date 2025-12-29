@@ -1,5 +1,7 @@
 - Work in progress **Do not reference just yet, the code and 3d printed files have not been released yet**
 
+🚨 Note: Always disconnect the Raspberry pi from power source before connecting wires to it.
+
 # 🖨️ 3D Printing Guide.
 
 - **Layer height:** 0.2 mm  
@@ -14,7 +16,6 @@
 - Print the **calibration guide** first to verify your printer tolerances.  
   All parts are designed with additional clearance to accommodate up to **±0.02 mm** dimensional deviation.
 
-Note: Always disconnect the Raspberry pi from power source before connecting wires to it.
 
 # 🔌 Electronics Assembly
 
