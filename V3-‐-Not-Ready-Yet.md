@@ -4,9 +4,11 @@
 
 - **Layer height:** 0.2 mm  
 - **Minimum walls:** 3  
+- **Infill:** 20 (Gyroid)
 - **Top / Bottom layers:** 5  
-- Enable **automatic Tree supports** for all parts.  
-  Some areas require supports but can be hard to spot in the slicer preview.
+- Enable **automatic Tree supports** for all parts
+  (Some areas require supports but can be hard to spot in the slicer preview.)
+- **Support Threshold Angle:** 10
 - All parts are **pre-oriented**.  
   It is strongly recommended to keep the same orientation and rotation, as the final aesthetics depend on it.
 - Print the **calibration guide** first to verify your printer tolerances.  
