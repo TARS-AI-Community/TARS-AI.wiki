@@ -1,5 +1,7 @@
 # ⚙️ Components Required
 
+**Reference the V2 branch in the repo for the right Code & 3d printed STL Files to use.**
+
 <html>
 <body>
 <table cellspacing="0" border="0">
