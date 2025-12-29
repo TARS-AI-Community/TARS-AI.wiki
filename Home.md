@@ -13,7 +13,7 @@ It is recommended to use the current version to avoid potential issues.
 
 * [V1 | - **Archived** - First version, Using TPU for the joints](./V1-‐-Archived)
 * [V2 | - **Current** - Working arms, Improved UI](./V2-‐-Current)
-* [V3 | - **Soon** - Easier To build, Each leg is independant](./V3)
+* [V3 | - **Soon** - Easier To build, Each leg is independant]
 
 ## Community and Support
 Join our community on Discord to discuss the project, ask questions, and get support from other TARS-AI enthusiasts.
