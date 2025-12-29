@@ -1,6 +1,6 @@
 Do not use unless you need to reference information.
 
-**⚠️ Reference the V2 branch in the repo for the right Code & 3d printed STL Files to use.**
+**⚠️ Reference the V1 branch in the repo for the right Code & 3d printed STL Files to use.**
 
 # Hardware Requirements
 
