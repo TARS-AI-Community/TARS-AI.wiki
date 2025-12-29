@@ -86,7 +86,13 @@ It should look like this once completed.
 * Remove the plastic casing on the USB to AUDIO board and install it on the Lower Chassis Lid using 2 m3x5mm screws.
 * Using Velcro Straps, install the Battery on the Chassis Lid in this orientation, if the Velcro Straps are too long you can cut them.
 
+<img width="545" height="765" alt="image" src="https://github.com/user-attachments/assets/7c8ca000-8c57-4636-9f21-7057b5e2bc69" />
 
+* using 2 m3x5mm screws, install the camera to the upper torso lid
+
+<img width="748" height="833" alt="image" src="https://github.com/user-attachments/assets/7b54eb8c-c70a-44b4-8026-75bd01e57e42" />
+
+* Secure the screen to the upper torso lid using 3 m3x8mm screws, 2 of these will use the screen clip parts to hold one side in place.
 
 <br>
 <br>
