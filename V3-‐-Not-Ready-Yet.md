@@ -94,6 +94,10 @@ It should look like this once completed.
 
 * Secure the screen to the upper torso lid using 3 m3x8mm screws, 2 of these will use the screen clip parts to hold one side in place.
 
+<img width="830" height="557" alt="image" src="https://github.com/user-attachments/assets/a40bba52-8c5f-42b4-97bb-0f537c1249ae" />
+
+* Whenever needed, you can connect the Screen and Camera to the DSI Connectors on the raspberry pi. CAM/DSI 0 = Screen and CAM/DSI 1 = Camera
+
 <br>
 <br>
 <br>
