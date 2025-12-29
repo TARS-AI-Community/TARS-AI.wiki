@@ -1,5 +1,7 @@
 Do not use unless you need to reference information.
 
+**⚠️ Reference the V2 branch in the repo for the right Code & 3d printed STL Files to use.**
+
 # Hardware Requirements
 
 The buck converter and USB power modules are the most important power components and there are many options depending on your build choices. If you have any questions ping us in the discord electrical channel.
