@@ -83,26 +83,43 @@ It should look like this once completed.
 
 # 🔊 Screen, Camera and Audio
 
-<img width="461" height="385" alt="image" src="https://github.com/user-attachments/assets/3c31dcff-1c76-4bc0-ba73-45948d541b79" />
+## Step 1: Install USB Audio Board and Battery
 
-* Remove the plastic casing on the USB to AUDIO board and install it on the Lower Chassis Lid using 2 m3x5mm screws.
-* Using Velcro Straps, install the Battery on the Chassis Lid in this orientation, if the Velcro Straps are too long you can cut them.
+![USB Audio Board Installation](https://github.com/user-attachments/assets/3c31dcff-1c76-4bc0-ba73-45948d541b79)
 
-<img width="545" height="765" alt="image" src="https://github.com/user-attachments/assets/7c8ca000-8c57-4636-9f21-7057b5e2bc69" />
+- Remove the plastic casing on the USB to AUDIO board
+- Install it on the Lower Chassis Lid using **2 M3x5mm screws**
+- Using Velcro Straps, install the Battery on the Chassis Lid in the orientation shown
+- If the Velcro Straps are too long, you can cut them
 
-* using 2 m3x5mm screws, install the camera to the upper torso lid
+---
 
-<img width="748" height="833" alt="image" src="https://github.com/user-attachments/assets/7b54eb8c-c70a-44b4-8026-75bd01e57e42" />
+## Step 2: Install Camera
 
-* Secure the screen to the upper torso lid using 3 m3x8mm screws, 2 of these will use the screen clip parts to hold one side in place.
+![Camera Installation](https://github.com/user-attachments/assets/7c8ca000-8c57-4636-9f21-7057b5e2bc69)
 
-<img width="830" height="557" alt="image" src="https://github.com/user-attachments/assets/a40bba52-8c5f-42b4-97bb-0f537c1249ae" />
+- Using **2 M3x5mm screws**, install the camera to the Upper Torso Lid
 
-* Whenever needed, you can connect the Screen and Camera to the DSI Connectors on the raspberry pi. CAM/DSI 0 = Screen and CAM/DSI 1 = Camera
+---
 
-<br>
-<br>
-<br>
+## Step 3: Install Screen
+
+![Screen Installation](https://github.com/user-attachments/assets/7b54eb8c-c70a-44b4-8026-75bd01e57e42)
+
+- Secure the screen to the Upper Torso Lid using **3 M3x8mm screws**
+- Use the Screen Clip parts to hold one side in place with 2 of the screws
+
+---
+
+## Step 4: Connect Screen and Camera to Raspberry Pi
+
+![DSI Connection Diagram](https://github.com/user-attachments/assets/a40bba52-8c5f-42b4-97bb-0f537c1249ae)
+
+- When needed, connect the Screen and Camera to the DSI Connectors on the Raspberry Pi:
+  - **CAM/DSI 0** = Screen
+  - **CAM/DSI 1** = Camera
+
+---
 
 # 💻 Raspberry Pi OS Installation
 
