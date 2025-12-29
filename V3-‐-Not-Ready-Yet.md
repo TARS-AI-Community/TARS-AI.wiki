@@ -60,7 +60,7 @@ It should look like this once completed.
 
 - Place the Raspberry Pi on its support and use **2 M3x8mm screws** and the Raspberry Pi Support Bracket to hold it in place.
 
-![Raspberry Pi Assembly](https://github.com/user-attachments/assets/8098d1cc-8822-48da-94be-62293aef49c1)
+![Raspberry Pi Assembly](https://github.com/user-attachments/assets/7289d7d4-6073-4a92-90e7-4f57d1622515)
 
 - Place the Raspberry Pi and support on top of the buck converter assembly and secure it in place using **2 M3x5mm screws**.
 
