@@ -14,6 +14,7 @@
 - Print the **calibration guide** first to verify your printer tolerances.  
   All parts are designed with additional clearance to accommodate up to **±0.02 mm** dimensional deviation.
 
+Note: Always disconnect the Raspberry pi from power source before connecting wires to it.
 
 # 🔌 Electronics Assembly
 
