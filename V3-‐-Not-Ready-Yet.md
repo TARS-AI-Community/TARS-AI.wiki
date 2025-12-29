@@ -1,4 +1,4 @@
-- Work in progress ** Do not reference just yet**
+- Work in progress **Do not reference just yet, the code and 3d printed files have not been released yet**
 
 # 🔌 Electronics Assembly
 
