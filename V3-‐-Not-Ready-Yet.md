@@ -10,7 +10,7 @@
 - All parts are **pre-oriented**.  
   It is strongly recommended to keep the same orientation and rotation, as the final aesthetics depend on it.
 - Print the **calibration guide** first to verify your printer tolerances.  
-  All parts are designed with additional clearance to accommodate up to **±0.2 mm** dimensional deviation.
+  All parts are designed with additional clearance to accommodate up to **±0.02 mm** dimensional deviation.
 
 
 # 🔌 Electronics Assembly
