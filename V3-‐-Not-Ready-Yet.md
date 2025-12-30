@@ -10,7 +10,7 @@
 - **Top / Bottom layers:** 5  
 - Enable **automatic Tree supports** for all parts
   (Some areas require supports but can be hard to spot in the slicer preview.)
-- **Support Threshold Angle:** 10
+- **Support Threshold Angle:** 10 (Avoid having supports in the screw holes)
 - All parts are **pre-oriented**.  
   It is strongly recommended to keep the same orientation and rotation, as the final aesthetics depend on it.
 - Print the **calibration guide** first to verify your printer tolerances.  
