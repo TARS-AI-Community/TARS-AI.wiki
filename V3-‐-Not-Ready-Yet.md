@@ -453,10 +453,22 @@ Using **2 M3x20mm screws**, attach the servo connector arm on the Pusher. **Impo
 Use **4 M3x18mm screws** to bolt down the left and right Torso Servo Clip. I am also using a small tie-wrap to bundle the wires together here so they do not get caught in the mechanism.
 
 
+<img width="530" height="562" alt="image" src="https://github.com/user-attachments/assets/d70b12a2-b182-4780-a777-0ebc25ccf478" />
+
+The usb cable for the Audio Card is a bit bulky so fold it and attach it with some tie-wrap in order for it to use less space in the case and be out of the way of the mechanism.
+
+
 <img width="683" height="685" alt="image" src="https://github.com/user-attachments/assets/831251e0-be64-417f-8b95-fc74aa6605b7" />
 
 use 4 m3x12mm to secure the top and lower lids (red arrows) and use 4 m3x16 to assemble the bottom footpad and base to the lower chassis.
 
+
+<img width="791" height="791" alt="image" src="https://github.com/user-attachments/assets/53b91d77-eb05-4b79-accf-00f67f38f85e" />
+
+Place the leg spacer between the case and the Hull part and using 2 m3x20mm screw, first secure the Hull Hub to the Hull part and then bolt the servo clip over the servo using 3 m3x20mm screws.
+
+
 ---
 
 # 🦿Legs (No Arm Version)
+
