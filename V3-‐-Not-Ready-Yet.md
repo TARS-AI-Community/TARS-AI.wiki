@@ -452,6 +452,11 @@ Using **2 M3x20mm screws**, attach the servo connector arm on the Pusher. **Impo
 
 Use **4 M3x18mm screws** to bolt down the left and right Torso Servo Clip. I am also using a small tie-wrap to bundle the wires together here so they do not get caught in the mechanism.
 
+
+<img width="683" height="685" alt="image" src="https://github.com/user-attachments/assets/831251e0-be64-417f-8b95-fc74aa6605b7" />
+
+use 4 m3x12mm to secure the top and lower lids (red arrows) and use 4 m3x16 to assemble the bottom footpad and base to the lower chassis.
+
 ---
 
 # 🦿Legs (No Arm Version)
