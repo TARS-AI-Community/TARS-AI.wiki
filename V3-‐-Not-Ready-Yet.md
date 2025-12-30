@@ -122,7 +122,7 @@ It should look like this once completed.
 
 # 💻 Raspberry Pi OS Installation
 
-## 🧩 What You'll Need
+## What You'll Need
 
 - **Raspberry Pi 5**
 - **Active Cooler**
