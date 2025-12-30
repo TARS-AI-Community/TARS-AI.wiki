@@ -113,11 +113,12 @@ It should look like this once completed.
 
 ## Step 4: Connect Screen and Camera to Raspberry Pi
 
-![DSI Connection Diagram](https://github.com/user-attachments/assets/a40bba52-8c5f-42b4-97bb-0f537c1249ae)
+![DSI Connection Diagram](https://github.com/user-attachments/assets/0cef9750-a301-4eae-a612-0613985373a6)
+
 
 - When needed, connect the Screen and Camera to the DSI Connectors on the Raspberry Pi (Be gentle with these connectors, they are easy to break):
-  - **CAM/DSI 0** = Screen
-  - **CAM/DSI 1** = Camera
+  - **CAM/DSI 0** = Camera
+  - **CAM/DSI 1** = Screen
 
 ---
 
