@@ -353,7 +353,7 @@ Pass each speaker module through the side opening in the Upper Chassis, ensuring
 
 ![Leg Mount Assembly](https://github.com/user-attachments/assets/b78bce82-e112-4daf-8f17-f18387f3d127)
 
-Assemble the Left and Right leg mount assembly using **4 M3x35mm screws** to link the Channel, Pusher, Pusher Guide and Shaft. 
+Assemble the Left and Right leg mount assembly using **2 M3x35mm screws** on each side to link the Channel, Pusher, Pusher Guide and Shaft. 
 
 **Important:** 
 - Each assembly should slide easily without having any play
