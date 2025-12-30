@@ -2,7 +2,7 @@
 
 🚨 Note: Always disconnect the Raspberry pi from power source before connecting wires to it.
 
-# 🖨️ 3D Printing Guide.
+# 🖨️ 3D Printing Guide
 
 - **Layer height:** 0.2 mm  
 - **Minimum walls:** 3  
@@ -16,6 +16,7 @@
 - Print the **calibration guide** first to verify your printer tolerances.  
   All parts are designed with additional clearance to accommodate up to **±0.02 mm** dimensional deviation.
 
+---
 
 # 🔌 Electronics Assembly
 
@@ -48,7 +49,6 @@ It should look like this once completed.
 
 - Insert the Battery charger plug in the support and use an **M3x8mm screw** to hold it in place.
 
-
 ![Voltage Adjustment](https://github.com/user-attachments/assets/696ccf03-638e-4afb-b05b-30d2193e9819)
 
 - Connect the Battery and turn the power ON. 
@@ -79,7 +79,6 @@ It should look like this once completed.
 **At this stage, the electronics setup is complete** and you should be able to power the Raspberry Pi, the Servo Controller (PCA9685) and the INA260 (if using). You can keep the charger plugged in while everything is powered on, it will charge the battery at the same time as providing enough power for the computer.
 
 ---
-
 
 # 🔊 Screen, Camera and Audio
 
@@ -115,7 +114,6 @@ It should look like this once completed.
 
 ![DSI Connection Diagram](https://github.com/user-attachments/assets/0cef9750-a301-4eae-a612-0613985373a6)
 
-
 - When needed, connect the Screen and Camera to the DSI Connectors on the Raspberry Pi (Be gentle with these connectors, they are easy to break):
   - **CAM/DSI 0** = Camera
   - **CAM/DSI 1** = Screen
@@ -124,36 +122,36 @@ It should look like this once completed.
 
 # 💻 Raspberry Pi OS Installation
 
-🧩 What You’ll Need
+## 🧩 What You'll Need
+
 - **Raspberry Pi 5**
 - **Active Cooler**
 - **microSD card** (16 GB minimum, 32 GB+ recommended)
 - **microSD card reader** for your computer
 - **Keyboard and mouse** (Optional, you can SSH, or VNC *)
 - **HDMI cable + Micro HDMI adapter + monitor** (Optional, we can use the screen we installed above or you can use VNC *)
-- **USB-C power supply** (27 W official recommended, Optional, we the electronics section shows how you can power the Raspberry Pi)
+- **USB-C power supply** (27 W official recommended, Optional, the electronics section shows how you can power the Raspberry Pi)
 
 (* Refer to the How To section on how to SSH or use VNC)
 
 Before anything else, install the active cooler on the raspberry pi. Connecting to a monitor is optional if you know how to SSH to do all of the rest of the installation.
 
-<br>
-<br>
+---
 
-⬇️ Step 1 — Download Raspberry Pi Imager
+## Step 1: Download Raspberry Pi Imager
+
 1. Go to the official Raspberry Pi site:  
    🔗 [https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
 2. Download and install **Raspberry Pi Imager** for your operating system (Windows, macOS, or Ubuntu).
 
-<br>
-<br>
+---
 
-💾 Step 2 — Flash Raspberry Pi OS to the microSD Card
+## Step 2: Flash Raspberry Pi OS to the microSD Card
 
 1. Launch **Raspberry Pi Imager**.
-2. Click **“Choose Device”** → select **Raspberry Pi 5**.
-3. Click **“Choose OS”** → select `Raspberry Pi OS (64-bit)`  (Use Trixie)
-4. Click **“Choose Storage”** → select your microSD card.
+2. Click **"Choose Device"** → select **Raspberry Pi 5**.
+3. Click **"Choose OS"** → select `Raspberry Pi OS (64-bit)` (Use Trixie)
+4. Click **"Choose Storage"** → select your microSD card.
 5. Click the ⚙️ **settings icon** (bottom right) to open **advanced settings**:
    - Enable **SSH** (optional, for remote access)
    - Set a **hostname**
@@ -163,152 +161,171 @@ Before anything else, install the active cooler on the raspberry pi. Connecting 
 6. Click **Save** → then **Write**.  
    Wait a few minutes for the flashing process to complete.
 
-<br>
-<br>
+---
 
-⚙️ Step 3 - Modify the config.txt File for DSI Display
-    - After flashing is complete, open the boot partition on your SD card (should show up as a drive in File Explorer).
-    - Open the file: config.txt.
-    - Scroll to the bottom and add the following lines:
+## Step 3: Modify the config.txt File for DSI Display
+
+- After flashing is complete, open the boot partition on your SD card (should show up as a drive in File Explorer).
+- Open the file: `config.txt`.
+- Scroll to the bottom and add the following lines:
 
 ```
 dtoverlay=vc4-kms-v3d
 dtoverlay=vc4-kms-dsi-waveshare-panel,7_0_inchC,dsi0
 ```
 
-NOTE: You may already have the “dtoverlay=vc4-kms-v3d” line in your config.txt. In that case, you DO NOT need to add it again.
-    - Save the file.
-    - Right-click the SD card and choose Eject.
+**NOTE:** You may already have the "dtoverlay=vc4-kms-v3d" line in your config.txt. In that case, you DO NOT need to add it again.
 
-<br>
-<br>
+- Save the file.
+- Right-click the SD card and choose Eject.
 
-🔌 Step 4 — Boot the Raspberry Pi 5
+---
+
+## Step 4: Boot the Raspberry Pi 5
 
 1. Insert the **microSD card** into your Raspberry Pi 5.
 2. Connect the **monitor**, **keyboard**, **mouse**.
 3. Connect the **power cable**
 
-<br>
+---
 
-🔄 Step 5 — Update the System
+## Step 5: Update the System
 
 Once you reach the desktop or connect via SSH, open a terminal and run:
+
 ```bash 
 sudo apt update && sudo apt full-upgrade -y 
 sudo reboot
 ```
-This ensures you’re running the latest kernel and firmware optimized for Raspberry Pi 5.
 
-<br>
-<br>
+This ensures you're running the latest kernel and firmware optimized for Raspberry Pi 5.
 
-🧩 Step 6 - Enable Interfaces
+---
+
+## Step 6: Enable Interfaces
 
 If you need to enable interfaces like camera, I2C, or SPI, run:
+
 ```bash
 sudo raspi-config
 ```
 
 Then navigate to Enable the Camera, I2C, SPI, VNC.
 
-
-***
-<br>
-<br>
-<br>
-
+---
 
 # 🧠 TARS Software Installation
 
-📂 Step 1 — Clone the TARS-AI Repository
+## Step 1: Clone the TARS-AI Repository
 
 1. Open a terminal on your Raspberry Pi.
 2. Install Python venv (if not already installed) and clone the repository:
+
 ```console
 sudo apt install python3-venv -y
 ```
+
 ```bash
 git clone https://github.com/TARS-AI-Community/TARS-AI
 ```
+
 3. Navigate to the cloned directory:
+
 ```bash
 cd TARS-AI
 ```
-4.Update script permissions:
+
+4. Update script permissions:
+
 ```bash
 chmod 777 Install.sh
 ```
+
 5. Allow the script to be executable:
+
 ```bash
 chmod a+x Install.sh
 ```
+
 6. Run the installation:
+
 ```bash
 ./Install.sh
 ```
 
-<br>
-<br>
+---
 
-🔑 Step 2 — Configure API Keys
+## Step 2: Configure API Keys
 
 To enable **LLM** and **TTS** functionality, you need to configure your API keys.
+
 - Open the `.env` file in the TARS-AI folder in a text editor and replace the placeholders with your valid API keys:
-```
+
+```bash
 sudo nano .env
 ```
 
 - **Get Your API Keys**
 
   **Required:**
-  - [OpenAI API Key](https://www.youtube.com/watch?v=OB99E7Y1cMA)
+  - [[OpenAI API Key](https://www.youtube.com/watch?v=OB99E7Y1cMA)](https://www.youtube.com/watch?v=OB99E7Y1cMA)
 
   **Recommended:**
-  - [Elevenlabs API Key](https://elevenlabs.io/app/developers/api-keys)
-  - [Picovoice](https://picovoice.ai)
+  - [[Elevenlabs API Key](https://elevenlabs.io/app/developers/api-keys)](https://elevenlabs.io/app/developers/api-keys)
+  - [[Picovoice](https://picovoice.ai/)](https://picovoice.ai)
 
 OpenAI is not free but it is also not expensive, Elevenlabs has a free tier and usually is enough for normal use, there are other free options in the software that can be used for free too.
 
-<br>
-<br>
+---
 
-📝 Step 3 - Configure the Program:
+## Step 3: Configure the Program
+
 - From the TARS-AI folder, navigate to the software source directory:
+
 ```bash
 cd src/
 ```
+
 - Open the `config.ini` file in the TARS-AI\src folder in a text editor and edit the options.
+
 ```bash
 sudo nano config.ini
 ```
 
-<br>
-<br>
+---
 
-▶️ Step 4 - Run the Program:
+## Step 4: Run the Program
+
 - From the TARS-AI folder:
+
 ```bash
 python App-Start.py
 ```
+
 Or
 
 - From the TARS-AI folder, Navigate to the software source directory:
+
 ```bash
 cd src/
 ```
+
 - Activate the Virtual Environment, the virtual environment must be activated each time you want to start the program:
+
 ```bash
 source .venv/bin/activate
 ```
-- you should now see `(.venv)` in your terminal shell prompt:
+
+- You should now see `(.venv)` in your terminal shell prompt:
 - Start the TARS-AI assistant:
+
 ```bash
 python app.py
 ```
 
 Note that while the program will run if there was no errors in the previous steps, a microphone and a way to output sound is required to interact with it. For now, you can use an USB microphone and something like bluetooth speakers if you want to test the Software while you are building the rest of the Robot.
 
+---
 
 # 📦 Torso Assembly
 
@@ -404,10 +421,12 @@ At this point, all electronics should be working on battery power. We will now s
 
 **Navigate to the servo tester app:**
 
-    cd TARS-AI
-    cd src
-    source .venv/bin/activate
-    python app-servotester.py
+```bash
+cd TARS-AI
+cd src
+source .venv/bin/activate
+python app-servotester.py
+```
 
 **Run Command 1:** Set all servos to preset position
 
@@ -453,27 +472,72 @@ Using **2 M3x20mm screws**, attach the servo connector arm on the Pusher. **Impo
 
 Use **4 M3x18mm screws** to bolt down the left and right Torso Servo Clip. I am also using a small tie-wrap to bundle the wires together here so they do not get caught in the mechanism.
 
+---
 
-<img width="530" height="562" alt="image" src="https://github.com/user-attachments/assets/d70b12a2-b182-4780-a777-0ebc25ccf478" />
+## Step 10: Install USB Cable and Chassis Lids
 
-The usb cable for the Audio Card is a bit bulky so fold it and attach it with some tie-wrap in order for it to use less space in the case and be out of the way of the mechanism.
+![USB Cable Management](https://github.com/user-attachments/assets/d70b12a2-b182-4780-a777-0ebc25ccf478)
 
-
-<img width="683" height="685" alt="image" src="https://github.com/user-attachments/assets/831251e0-be64-417f-8b95-fc74aa6605b7" />
-
-use 4 m3x12mm to secure the top and lower lids (red arrows) and use 4 m3x16 to assemble the bottom footpad and base to the lower chassis.
-
-
-<img width="791" height="791" alt="image" src="https://github.com/user-attachments/assets/53b91d77-eb05-4b79-accf-00f67f38f85e" />
-
-Place the leg spacer (identified by the blue arrow) between the case and the Hull part and using 2 m3x20mm screw, first secure the Hull Hub to the Hull part and then bolt the servo clip over the servo using 3 m3x20mm screws. Do the same thing for both sides (Left and Right)
-
-
-<img width="533" height="492" alt="image" src="https://github.com/user-attachments/assets/62ee5e1c-339a-4cf8-8d81-51b7bafc4c18" />
-
-Install the Hull Lid using 4 m3x12mm screws.
+The USB cable for the Audio Card is a bit bulky so fold it and attach it with some tie-wrap in order for it to use less space in the case and be out of the way of the mechanism.
 
 ---
 
-# 🦿Legs (No Arm Version)
+## Step 11: Secure Chassis and Install Base
 
+![Chassis Assembly](https://github.com/user-attachments/assets/831251e0-be64-417f-8b95-fc74aa6605b7)
+
+- Use **4 M3x12mm screws** to secure the top and lower lids (red arrows)
+- Use **4 M3x16mm screws** to assemble the bottom footpad and base to the lower chassis
+
+---
+
+## Step 12: Install Hull and Leg Components
+
+![Hull Installation](https://github.com/user-attachments/assets/53b91d77-eb05-4b79-accf-00f67f38f85e)
+
+- Place the leg spacer (identified by the blue arrow) between the case and the Hull part
+- Using **2 M3x20mm screws**, first secure the Hull Hub to the Hull part
+- Then bolt the servo clip over the servo using **3 M3x20mm screws**
+- Do the same thing for both sides (Left and Right)
+
+---
+
+## Step 13: Install Hull Lid
+
+![Hull Lid Installation](https://github.com/user-attachments/assets/62ee5e1c-339a-4cf8-8d81-51b7bafc4c18)
+
+Install the Hull Lid using **4 M3x12mm screws**.
+
+---
+
+# 🦿 Legs (No Arm Version)
+
+## Step 1: Install Speakers on Lower Leg Lid
+
+![Speaker Installation](https://github.com/user-attachments/assets/e4ad1556-d2f4-431d-b523-6a196aae46a1)
+
+Place the speakers on the Lower Leg Lid and set it in place using **2 M3x8mm screws**. Do the same thing for the other side.
+
+---
+
+## Step 2: Attach Lower Leg Lid
+
+![Lower Leg Lid Installation](https://github.com/user-attachments/assets/13a036c1-5bde-4c6a-a36d-23203d9c3ee6)
+
+Place the Lid on the Lower Leg Case and secure it using **4 M3x12mm screws**. Do the same thing for the other side.
+
+---
+
+## Step 3: Install Footpad
+
+![Footpad Installation](https://github.com/user-attachments/assets/e71cd54c-0ba7-4a18-8285-e61220a6a8f5)
+
+Put the footpad on using **4 M3x8mm screws**. Do the same for the other side.
+
+---
+
+## Step 4: Join Lower Leg to Hull
+
+![Lower Leg to Hull Connection](https://github.com/user-attachments/assets/7bb67158-61fd-41f4-b66e-6bef17c19d01)
+
+Join the Lower Leg to the Hull using **4 M3x16mm screws**. Do the same for the other side.
