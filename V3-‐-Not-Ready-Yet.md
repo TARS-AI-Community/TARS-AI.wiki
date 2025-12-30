@@ -465,7 +465,7 @@ use 4 m3x12mm to secure the top and lower lids (red arrows) and use 4 m3x16 to a
 
 <img width="791" height="791" alt="image" src="https://github.com/user-attachments/assets/53b91d77-eb05-4b79-accf-00f67f38f85e" />
 
-Place the leg spacer between the case and the Hull part and using 2 m3x20mm screw, first secure the Hull Hub to the Hull part and then bolt the servo clip over the servo using 3 m3x20mm screws.
+Place the leg spacer (identified by the blue arrow) between the case and the Hull part and using 2 m3x20mm screw, first secure the Hull Hub to the Hull part and then bolt the servo clip over the servo using 3 m3x20mm screws. Do the same thing for both sides (Left and Right)
 
 
 ---
