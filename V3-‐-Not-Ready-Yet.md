@@ -1,4 +1,4 @@
-- Work in progress **Do not reference just yet, the code and 3d printed files have not been released yet**
+- BETA
 
 🚨 Note: Always disconnect the Raspberry pi from power source before connecting wires to it.
 🚨 V3 Code and Parts will be released Soon and will be in BETA, Meaning more change will come.
