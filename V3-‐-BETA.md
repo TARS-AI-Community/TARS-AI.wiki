@@ -449,7 +449,7 @@ sudo apt install python3-venv -y
 ```
 
 ```bash
-git clone https://github.com/TARS-AI-Community/TARS-AI
+git clone -b V3 https://github.com/TARS-AI-Community/TARS-AI
 ```
 
 3. Navigate to the cloned directory:
