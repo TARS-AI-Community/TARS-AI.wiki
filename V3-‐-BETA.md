@@ -9,7 +9,7 @@
 > - 🦾 **ARM BUILD:** Components marked "(only if building the arms)" are required only for the full build with arms
 > - ⚡ **SOLDERING REQUIRED:** USB C breakout board and INA260 battery sensor require soldering
 > - **Speakers:** Check if speakers are already included with your USB sound card before purchasing separately. (They are with the link below)
-> - Before buying something else, it is recommended to ask first in the discord hardwares channel.
+> - Before buying something else, it is recommended to ask first in the corresponding discord channel.
 
 ### Build Configuration Summary
 - **Basic Build (No Arms):** Skip components marked "(only if building the arms)" - you'll need 4 MG996R servos and 1 kit of M3 screws
