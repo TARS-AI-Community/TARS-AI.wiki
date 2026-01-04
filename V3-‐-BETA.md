@@ -13,7 +13,7 @@
 ### Build Configuration Summary
 - **Basic Build (No Arms):** Skip components marked "(only if building the arms)" - you'll need 4 MG996R servos and 1 kit of M3 screws
 - **Full Build (With Arms):** Include all components - you'll need 6 MG996R servos, 4 MG90s servos, 6 servo extension cables, 4 magnets, and 2 kits of M3 screws
-- 2 Kits is more screw than actually required even for the build with arms but I guess they will serve for other projects. I will add a complete list with totals soon.
+- 2 screw Kits is more than actually required for the build with arms but I guess they will serve for other projects. I will add a complete list with totals soon if anyone want to purchase exactly what is required.
 - **⚠️ Important:** The arm version can be built at a later time, but it is strongly suggested to install the extension cables during the initial build so that you do not have to disassemble anything when ready to add them.
 
 ---
