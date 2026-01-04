@@ -8,7 +8,7 @@
 > - ⚠️ **USB CONNECTION - CHOOSE ONE:** The USB C breakout board is recommended (takes less space, carries more current) but requires soldering. The USB cable is easier (no soldering) but takes more space.
 > - 🦾 **ARM BUILD:** Components marked "(only if building the arms)" are required only for the full build with arms
 > - ⚡ **SOLDERING REQUIRED:** USB C breakout board and INA260 battery sensor require soldering
-> - **Speakers:** Check if speakers are included with your USB sound card before purchasing separately
+> - **Speakers:** Check if speakers are already included with your USB sound card before purchasing separately. (They are with the link below)
 
 ### Build Configuration Summary
 - **Basic Build (No Arms):** Skip components marked "(only if building the arms)" - you'll need 4 MG996R servos and 1 kit of M3 screws
