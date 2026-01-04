@@ -1,7 +1,7 @@
 - Work in progress **Do not reference just yet, the code and 3d printed files have not been released yet**
 🚨 Note: Always disconnect the Raspberry pi from power source before connecting wires to it.
 
-# Bill of Materials
+# 📋 Bill of Materials
 
 > **Important Notes:**
 > - ⚠️ **USB CONNECTION - CHOOSE ONE:** The USB C breakout board is recommended (takes less space, carries more current) but requires soldering. The USB cable is easier (no soldering) but takes more space.
