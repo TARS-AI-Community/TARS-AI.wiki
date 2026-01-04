@@ -745,19 +745,19 @@ Place the speakers on the Lower Leg Lid and set it in place using **2 M3x8mm scr
 
 ---
 
-## Step 2: Attach Lower Leg Lid
+## Step 2: Install Footpad
+
+![Footpad Installation](https://github.com/user-attachments/assets/962bc082-eede-492d-8c56-b1cb0095338d)
+
+Put the footpad on using **4 M3x8mm screws**. Do the same for the other side.
+
+---
+
+## Step 3: Attach Lower Leg Lid
 
 ![Lower Leg Lid Installation](https://github.com/user-attachments/assets/13a036c1-5bde-4c6a-a36d-23203d9c3ee6)
 
 Place the Lid on the Lower Leg Case and secure it using **4 M3x12mm screws**. Do the same thing for the other side.
-
----
-
-## Step 3: Install Footpad
-
-![Footpad Installation](https://github.com/user-attachments/assets/e71cd54c-0ba7-4a18-8285-e61220a6a8f5)
-
-Put the footpad on using **4 M3x8mm screws**. Do the same for the other side.
 
 ---
 
