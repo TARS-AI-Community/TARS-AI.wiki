@@ -60,19 +60,19 @@
 <td>Raspberry Pi 5 (4GB+ RAM)</td>
 <td>Main computing unit</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B0CK2FCG1K">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0CK2FCG1K" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>Raspberry Pi 5 Active Cooler</td>
 <td>Fan and Heat Sink for Pi</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B0CLXZBR5P">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0CLXZBR5P" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>5" 1024x600 LCD Display</td>
 <td>Main display</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B0DDTSZ5PQ">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0DDTSZ5PQ" target="_blank">(Buy)</a></td>
 </tr>
 
 <!-- Power Components -->
@@ -81,55 +81,55 @@
 <td>12V Rechargeable Li-ion Battery 3000 mAh with Charger</td>
 <td>Main power supply</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B0DF7T3LG1">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0DF7T3LG1" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>LM2596 DC 5A Adjustable Buck Converter</td>
 <td>Step-down converter for the servos (12V to 6V)</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B085T73CSD">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B085T73CSD" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>DC 6A USB Voltage Regulator</td>
 <td>Step-down converter for the Pi (12V to 5V, 5A)</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B07X5H4M42/">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B07X5H4M42/" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>Micro Rocker Switch</td>
 <td>Power switch</td>
 <td>1 – (1 needed)</td>
-<td><a href="https://www.amazon.com/dp/B07Y1GDRQG">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B07Y1GDRQG" target="_blank">(Buy)</a></td>
 </tr>
 <tr bgcolor="#fff3cd">
 <td><strong>USB Cable ⚠️ CHOOSE ONE</strong></td>
 <td><strong>Power connection for the Pi. Easy option (no soldering required) but takes more space</strong></td>
 <td>1 – (1 needed)</td>
-<td><a href="https://www.amazon.com/dp/B0DPF8TFC9">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0DPF8TFC9" target="_blank">(Buy)</a></td>
 </tr>
 <tr bgcolor="#fff3cd">
 <td><strong>USB C Male Breakout Board ⚠️ CHOOSE ONE</strong></td>
 <td><strong>Power connection for the Pi. Better option (takes less space, carries more current) but requires soldering ⚡</strong></td>
 <td>1 – (1 needed)</td>
-<td><a href="https://www.amazon.com/dp/B0D9W8B97B">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0D9W8B97B" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>40cm Dupont Cables (Male to Female)</td>
 <td>Connection cables for INA260 and PCA9685</td>
 <td>1 – (8 needed)</td>
-<td><a href="https://www.amazon.com/dp/B07GCZV4BS">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B07GCZV4BS" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>20 Gauge 2 Conductor Parallel Wire</td>
 <td>Parallel power wiring (~200cm)</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B0B9JCXN9M">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0B9JCXN9M" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>INA260 Battery Sensor <strong><font color="#388e3c">(OPTIONAL)</font></strong></td>
 <td>Battery monitoring (requires soldering ⚡)</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B07S8QYDF8">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B07S8QYDF8" target="_blank">(Buy)</a></td>
 </tr>
 
 <!-- Servo -->
@@ -138,25 +138,25 @@
 <td>PCA9685 16-Channel PWM/Servo Driver</td>
 <td>I2C interface for servo control</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B07BRS249H">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B07BRS249H" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>MG996R Servos</td>
 <td>Main servo</td>
 <td>1 – (4 needed (or 6 if building the arms))</td>
-<td><a href="https://www.amazon.com/dp/B0D7M2Y2BR">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0D7M2Y2BR" target="_blank">(Buy)</a></td>
 </tr>
 <tr bgcolor="#e3f2fd">
 <td><strong>MG90s Servos (only if building the arms)</strong></td>
 <td>Servos for the forearms and hands</td>
 <td>1 – (4 needed if building the arms)</td>
-<td><a href="https://www.amazon.com/dp/B0CP98TZJ2">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0CP98TZJ2" target="_blank">(Buy)</a></td>
 </tr>
 <tr bgcolor="#e3f2fd">
 <td><strong>12" Servo Extension Cables (Male to Female) (only if building the arms)</strong></td>
 <td>Extension cables for the servos</td>
 <td>1 - (6 needed if building the arms)</td>
-<td><a href="https://www.amazon.com/dp/B0983HX952">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0983HX952" target="_blank">(Buy)</a></td>
 </tr>
 
 <!-- Audio System -->
@@ -165,13 +165,13 @@
 <td>USB Sound Card</td>
 <td>Audio input and output board</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B0CN1C1VPR">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0CN1C1VPR" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>8Ω 5W Speaker</td>
 <td>Audio output (if they do not already come with the USB sound card)</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B082XDM9J3">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B082XDM9J3" target="_blank">(Buy)</a></td>
 </tr>
 
 <!-- Camera System -->
@@ -180,7 +180,7 @@
 <td>OV5647 Camera Module</td>
 <td>Visual input</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B08Q34FKFY">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B08Q34FKFY" target="_blank">(Buy)</a></td>
 </tr>
 
 <!-- Hardware -->
@@ -189,34 +189,36 @@
 <td><strong>10x3mm Magnets (only if building the arms)</strong></td>
 <td>For magnetic attachments</td>
 <td>1 – (4 needed)</td>
-<td><a href="https://www.amazon.com/dp/B0BVY5VYQY">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0BVY5VYQY" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>6" Velcro Straps</td>
 <td>Cable management</td>
 <td>1 – (2 needed)</td>
-<td><a href="https://www.amazon.com/dp/B081HH5X61">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B081HH5X61" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>Heat Shrink Tubing</td>
 <td>For securing wires</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B01MFA3OFA">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B01MFA3OFA" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>Spade Connectors</td>
 <td>For connecting the switch</td>
 <td>1 - (2 needed)</td>
-<td><a href="https://www.amazon.com/dp/B0FPQ3YS6M">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0FPQ3YS6M" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>M3 Screws</td>
 <td>M3 screws, different sizes used</td>
 <td>1 kit or 2 if building the arms</td>
-<td><a href="https://www.amazon.com/dp/B0B38GL3F8">(Buy)</a></td>
+<td><a href="https://www.amazon.com/dp/B0B38GL3F8" target="_blank">(Buy)</a></td>
 </tr>
 </tbody>
 </table>
+
+---
 
 
 
