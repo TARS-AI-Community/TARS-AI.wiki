@@ -1,6 +1,224 @@
 - Work in progress **Do not reference just yet, the code and 3d printed files have not been released yet**
-
 🚨 Note: Always disconnect the Raspberry pi from power source before connecting wires to it.
+
+# Bill of Materials
+
+> **Important Notes:**
+> - ⚠️ **USB CONNECTION - CHOOSE ONE:** The USB C breakout board is recommended (takes less space, carries more current) but requires soldering. The USB cable is easier (no soldering) but takes more space.
+> - 🦾 **ARM BUILD:** Components marked "(only if building the arms)" are required only for the full build with arms
+> - ⚡ **SOLDERING REQUIRED:** USB C breakout board and INA260 battery sensor require soldering
+> - **Speakers:** Check if speakers are included with your USB sound card before purchasing separately
+
+### Build Configuration Summary
+- **Basic Build (No Arms):** Skip components marked "(only if building the arms)" - you'll need 4 MG996R servos and 1 kit of M3 screws
+- **Full Build (With Arms):** Include all components - you'll need 6 MG996R servos, 4 MG90s servos, 6 servo extension cables, 4 magnets, and 2 kits of M3 screws
+- **⚠️ Important:** The arm version can be built at a later time, but it is strongly suggested to install the extension cables during the initial build so that you do not have to disassemble anything when ready to add them.
+
+---
+
+<table border="1" cellpadding="8" cellspacing="0">
+<thead>
+<tr bgcolor="#4CAF50">
+<th><font color="white">Category</font></th>
+<th><font color="white">Component</font></th>
+<th><font color="white">Description</font></th>
+<th><font color="white">Quantity</font></th>
+<th><font color="white">Link</font></th>
+</tr>
+</thead>
+<tbody>
+<!-- 3D Printing -->
+<tr>
+<td rowspan="4" bgcolor="#e8e8e8"><strong>3D Printing</strong></td>
+<td>3D Printer</td>
+<td>Any printer will do as long as the bed is at least 180x180</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>PETG Filament <strong><font color="#d32f2f">(RECOMMENDED)</font></strong></td>
+<td>Rigid components</td>
+<td>1kg</td>
+<td>—</td>
+</tr>
+<tr>
+<td>PLA Filament <strong><font color="#d32f2f">(ALTERNATIVE)</font></strong></td>
+<td>Rigid components. Cheaper and less durable</td>
+<td>1kg</td>
+<td>—</td>
+</tr>
+<tr>
+<td>TPU Filament <strong><font color="#388e3c">(OPTIONAL)</font></strong></td>
+<td>For the foot pads</td>
+<td>200g</td>
+<td>—</td>
+</tr>
+
+<!-- Core Components -->
+<tr>
+<td rowspan="3" bgcolor="#e8e8e8"><strong>Core Components</strong></td>
+<td>Raspberry Pi 5 (4GB+ RAM)</td>
+<td>Main computing unit</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B0CK2FCG1K">(Buy)</a></td>
+</tr>
+<tr>
+<td>Raspberry Pi 5 Active Cooler</td>
+<td>Fan and Heat Sink for Pi</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B0CLXZBR5P">(Buy)</a></td>
+</tr>
+<tr>
+<td>5" 1024x600 LCD Display</td>
+<td>Main display</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B0DDTSZ5PQ">(Buy)</a></td>
+</tr>
+
+<!-- Power Components -->
+<tr>
+<td rowspan="9" bgcolor="#e8e8e8"><strong>Power Components</strong></td>
+<td>12V Rechargeable Li-ion Battery 3000 mAh with Charger</td>
+<td>Main power supply</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B0DF7T3LG1">(Buy)</a></td>
+</tr>
+<tr>
+<td>LM2596 DC 5A Adjustable Buck Converter</td>
+<td>Step-down converter for the servos (12V to 6V)</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B085T73CSD">(Buy)</a></td>
+</tr>
+<tr>
+<td>DC 6A USB Voltage Regulator</td>
+<td>Step-down converter for the Pi (12V to 5V, 5A)</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B07X5H4M42/">(Buy)</a></td>
+</tr>
+<tr>
+<td>Micro Rocker Switch</td>
+<td>Power switch</td>
+<td>1 – (1 needed)</td>
+<td><a href="https://www.amazon.com/dp/B07Y1GDRQG">(Buy)</a></td>
+</tr>
+<tr bgcolor="#fff3cd">
+<td><strong>USB Cable ⚠️ CHOOSE ONE</strong></td>
+<td><strong>Power connection for the Pi. Easy option (no soldering required) but takes more space</strong></td>
+<td>1 – (1 needed)</td>
+<td><a href="https://www.amazon.com/dp/B0DPF8TFC9">(Buy)</a></td>
+</tr>
+<tr bgcolor="#fff3cd">
+<td><strong>USB C Male Breakout Board ⚠️ CHOOSE ONE</strong></td>
+<td><strong>Power connection for the Pi. Better option (takes less space, carries more current) but requires soldering ⚡</strong></td>
+<td>1 – (1 needed)</td>
+<td><a href="https://www.amazon.com/dp/B0D9W8B97B">(Buy)</a></td>
+</tr>
+<tr>
+<td>40cm Dupont Cables (Male to Female)</td>
+<td>Connection cables for INA260 and PCA9685</td>
+<td>1 – (8 needed)</td>
+<td><a href="https://www.amazon.com/dp/B07GCZV4BS">(Buy)</a></td>
+</tr>
+<tr>
+<td>20 Gauge 2 Conductor Parallel Wire</td>
+<td>Parallel power wiring (~200cm)</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B0B9JCXN9M">(Buy)</a></td>
+</tr>
+<tr>
+<td>INA260 Battery Sensor <strong><font color="#388e3c">(OPTIONAL)</font></strong></td>
+<td>Battery monitoring (requires soldering ⚡)</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B07S8QYDF8">(Buy)</a></td>
+</tr>
+
+<!-- Servo -->
+<tr>
+<td rowspan="4" bgcolor="#e8e8e8"><strong>Servo</strong></td>
+<td>PCA9685 16-Channel PWM/Servo Driver</td>
+<td>I2C interface for servo control</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B07BRS249H">(Buy)</a></td>
+</tr>
+<tr>
+<td>MG996R Servos</td>
+<td>Main servo</td>
+<td>1 – (4 needed (or 6 if building the arms))</td>
+<td><a href="https://www.amazon.com/dp/B0D7M2Y2BR">(Buy)</a></td>
+</tr>
+<tr bgcolor="#e3f2fd">
+<td><strong>MG90s Servos (only if building the arms)</strong></td>
+<td>Servos for the forearms and hands</td>
+<td>1 – (4 needed if building the arms)</td>
+<td><a href="https://www.amazon.com/dp/B0CP98TZJ2">(Buy)</a></td>
+</tr>
+<tr bgcolor="#e3f2fd">
+<td><strong>12" Servo Extension Cables (Male to Female) (only if building the arms)</strong></td>
+<td>Extension cables for the servos</td>
+<td>1 - (6 needed if building the arms)</td>
+<td><a href="https://www.amazon.com/dp/B0983HX952">(Buy)</a></td>
+</tr>
+
+<!-- Audio System -->
+<tr>
+<td rowspan="2" bgcolor="#e8e8e8"><strong>Audio System</strong></td>
+<td>USB Sound Card</td>
+<td>Audio input and output board</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B0CN1C1VPR">(Buy)</a></td>
+</tr>
+<tr>
+<td>8Ω 5W Speaker</td>
+<td>Audio output (if they do not already come with the USB sound card)</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B082XDM9J3">(Buy)</a></td>
+</tr>
+
+<!-- Camera System -->
+<tr>
+<td bgcolor="#e8e8e8"><strong>Camera System</strong></td>
+<td>OV5647 Camera Module</td>
+<td>Visual input</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B08Q34FKFY">(Buy)</a></td>
+</tr>
+
+<!-- Hardware -->
+<tr>
+<td rowspan="5" bgcolor="#e8e8e8"><strong>Hardware</strong></td>
+<td><strong>10x3mm Magnets (only if building the arms)</strong></td>
+<td>For magnetic attachments</td>
+<td>1 – (4 needed)</td>
+<td><a href="https://www.amazon.com/dp/B0BVY5VYQY">(Buy)</a></td>
+</tr>
+<tr>
+<td>6" Velcro Straps</td>
+<td>Cable management</td>
+<td>1 – (2 needed)</td>
+<td><a href="https://www.amazon.com/dp/B081HH5X61">(Buy)</a></td>
+</tr>
+<tr>
+<td>Heat Shrink Tubing</td>
+<td>For securing wires</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B01MFA3OFA">(Buy)</a></td>
+</tr>
+<tr>
+<td>Spade Connectors</td>
+<td>For connecting the switch</td>
+<td>1 - (2 needed)</td>
+<td><a href="https://www.amazon.com/dp/B0FPQ3YS6M">(Buy)</a></td>
+</tr>
+<tr>
+<td>M3 Screws</td>
+<td>M3 screws, different sizes used</td>
+<td>1 kit or 2 if building the arms</td>
+<td><a href="https://www.amazon.com/dp/B0B38GL3F8">(Buy)</a></td>
+</tr>
+</tbody>
+</table>
+
+
 
 # 🖨️ 3D Printing Guide
 
