@@ -439,6 +439,8 @@ Then navigate to Enable the Camera, I2C, SPI, VNC.
 
 # 🧠 TARS Software Installation
 
+- It is recommended to use VNC do do these steps (./*-How-to#%EF%B8%8F-connecting-to-rpi-via-vnc)
+
 ## Step 1: Clone the TARS-AI Repository
 
 1. Open a terminal on your Raspberry Pi.
