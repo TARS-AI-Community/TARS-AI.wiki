@@ -233,6 +233,7 @@
 - **Minimum walls:** 3  
 - **Infill:** 20 (Gyroid)
 - **Top / Bottom layers:** 5  
+- Don't use any Brim
 - Enable **automatic Tree supports** for all parts
   (Some areas require supports but can be hard to spot in the slicer preview.)
 - **Support Threshold Angle:** 10 (Avoid having supports in the screw holes)
