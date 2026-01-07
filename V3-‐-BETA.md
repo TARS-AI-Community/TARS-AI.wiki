@@ -321,7 +321,7 @@ It should look like this once completed.
 
 ## Step 2: Install Camera
 
-![Camera Installation](https://github.com/user-attachments/assets/7c8ca000-8c57-4636-9f21-7057b5e2bc69)
+![Camera Installation](https://github.com/user-attachments/assets/334d266d-e508-41e8-891b-126f198058c9)
 
 - Using **2 M3x5mm screws**, install the camera to the Upper Torso Lid
 
