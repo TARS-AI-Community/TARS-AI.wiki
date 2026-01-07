@@ -335,7 +335,7 @@ It should look like this once completed.
 
 ![Lid Installation](https://github.com/user-attachments/assets/2e52ef4d-7671-4c6c-b1a7-1c4b80d39d3e)
 
-- Install the support and screen on the Upper Lid 5inch using *4 M3x5mm screws**
+- Install the support and screen on the Upper Lid 5inch using **4 M3x5mm screws**
 
 ---
 
