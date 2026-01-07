@@ -329,10 +329,13 @@ It should look like this once completed.
 
 ## Step 3: Install Screen
 
-![Screen Installation](https://github.com/user-attachments/assets/77ecef62-1bd4-47f4-8f90-112d67913b59)
+![Screen Installation](https://github.com/user-attachments/assets/91f445e2-523c-44fe-b50a-353b49527f63)
 
-- Secure the screen to the Upper Torso Lid using **3 M3x8mm screws**
-- Use the Screen Clip parts to hold one side in place with 2 of the screws
+- Secure the screen to the Screen Support using the screws that came with the Screen kit.
+
+![Lid Installation](https://github.com/user-attachments/assets/2e52ef4d-7671-4c6c-b1a7-1c4b80d39d3e)
+
+- Install the support and screen on the Upper Lid 5inch using *4 M3x5mm screws**
 
 ---
 
