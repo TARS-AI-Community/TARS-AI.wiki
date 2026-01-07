@@ -12,8 +12,8 @@ Versions represent a major overhaul of the Hardware and Software and are technic
 It is recommended to use the current version to avoid potential issues.
 
 * [V1 | - **Archived** - First version, Using TPU for the joints](./V1-‐-Archived)
-* [V2 | - **Current** - Working arms, Improved UI](./V2-‐-Current)
-* [V3 | - **Soon** - Easier To build, Each leg is independant]
+* [V2 | - **Archived** - Working arms, Improved UI](./V2-‐-Current)
+* [V3 | - **Current** - Easier To build, Each leg is independant](./V3-‐-Beta)
 
 ## Community and Support
 Join our community on Discord to discuss the project, ask questions, and get support from other TARS-AI enthusiasts.
