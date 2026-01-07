@@ -323,7 +323,7 @@ It should look like this once completed.
 
 ![Camera Installation](https://github.com/user-attachments/assets/334d266d-e508-41e8-891b-126f198058c9)
 
-- Using **2 M3x5mm screws**, install the camera to the Upper Torso Lid
+- Using **2 M3x5mm screws**, install the camera to the Upper Lid 5inch
 
 ---
 
