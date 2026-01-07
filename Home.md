@@ -12,7 +12,7 @@ Versions represent a major overhaul of the Hardware and Software and are technic
 It is recommended to use the current version to avoid potential issues.
 
 * [V1 | - **Archived** - First version, Using TPU for the joints](./V1-‐-Archived)
-* [V2 | - **Archived** - Working arms, Improved UI](./V2-‐-Current)
+* [V2 | - **Archived** - Working arms, Improved UI](./V2-‐-Archived)
 * [V3 | - **Current** - Easier To build, Each leg is independant](./V3-‐-Beta)
 
 ## Community and Support
