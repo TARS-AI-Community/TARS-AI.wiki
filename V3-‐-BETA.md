@@ -20,7 +20,6 @@
 - **⚠️ Important:** The arm version can be built at a later time, but it is strongly suggested to install the extension cables during the initial build so that you do not have to disassemble anything when ready to add them.
 
 ---
-
 <table border="1" cellpadding="8" cellspacing="0">
 <thead>
 <tr bgcolor="#4CAF50">
@@ -61,7 +60,7 @@
 
 <!-- Core Components -->
 <tr>
-<td rowspan="3" bgcolor="#e8e8e8"><strong>Core Components</strong></td>
+<td rowspan="2" bgcolor="#e8e8e8"><strong>Core Components</strong></td>
 <td>Raspberry Pi 5 (4GB+ RAM)</td>
 <td>Main computing unit</td>
 <td>1</td>
@@ -73,11 +72,26 @@
 <td>1</td>
 <td><a href="https://www.amazon.com/dp/B0CLXZBR5P" target="_blank">(Buy)</a></td>
 </tr>
+
+<!-- Display -->
 <tr>
-<td>5" 1024x600 LCD Display</td>
-<td>Main display</td>
-<td>1</td>
+<td rowspan="3" bgcolor="#e8e8e8"><strong>Display</strong></td>
+<td bgcolor="#fff3cd"><strong>5" 1024x600 LCD Display ⚠️ CHOOSE ONE</strong></td>
+<td><strong>Higher resolution display option</strong></td>
+<td>1 – (1 needed)</td>
 <td><a href="https://www.amazon.com/dp/B0DDTSZ5PQ" target="_blank">(Buy)</a></td>
+</tr>
+<tr>
+<td bgcolor="#fff3cd"><strong>5" 800x480 LCD Display ⚠️ CHOOSE ONE</strong></td>
+<td><strong>Standard resolution display option</strong></td>
+<td>1 – (1 needed)</td>
+<td><a href="https://www.amazon.com/dp/B0CXTFN8K9" target="_blank">(Buy)</a></td>
+</tr>
+<tr>
+<td>200mm DSI Ribbon Cable <strong><font color="#388e3c">(OPTIONAL)</font></strong></td>
+<td>Prevents having to fold the cables that come with the screens</td>
+<td>1</td>
+<td><a href="https://www.amazon.com/dp/B0D12N6TLW" target="_blank">(Buy)</a></td>
 </tr>
 
 <!-- Power Components -->
