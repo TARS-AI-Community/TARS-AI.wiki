@@ -89,7 +89,7 @@
 </tr>
 <tr>
 <td>200mm DSI Ribbon Cable <strong><font color="#388e3c">(OPTIONAL)</font></strong></td>
-<td>Prevents having to fold the cables that come with the screens</td>
+<td>Prevents having to fold the cable that come with the screen</td>
 <td>1</td>
 <td><a href="https://www.amazon.com/dp/B0D12N6TLW" target="_blank">(Buy)</a></td>
 </tr>
