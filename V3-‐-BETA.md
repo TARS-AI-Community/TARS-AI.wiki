@@ -43,7 +43,7 @@
 <tr>
 <td>PETG Filament <strong><font color="#d32f2f">(RECOMMENDED)</font></strong></td>
 <td>Rigid components</td>
-<td>1kg</td>
+<td>1kg (1.5kg for the arm version)</td>
 <td>—</td>
 </tr>
 <tr>
