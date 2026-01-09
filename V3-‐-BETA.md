@@ -18,6 +18,7 @@
 - **Full Build (With Arms):** Include all components - you'll need 6 MG996R servos, 4 MG90s servos, 6 servo extension cables, 4 magnets, and 2 kits of M3 screws
 - 2 screw Kits is more than actually required for the build with arms but I guess they will serve for other projects. I will add a complete list with totals soon if anyone want to purchase exactly what is required.
 - **⚠️ Important:** The arm version can be built at a later time, but it is strongly suggested to install the extension cables during the initial build so that you do not have to disassemble anything when ready to add them.
+- There are 2 different screen supports (one 1024x600 and one 800x480). Print the one required for the screen you have bought.
 
 ---
 <table border="1" cellpadding="8" cellspacing="0">
