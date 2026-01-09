@@ -12,6 +12,9 @@
 > - ⚡ **SOLDERING REQUIRED:** USB C breakout board and INA260 battery sensor require soldering
 > - **Speakers:** Check if speakers are already included with your USB sound card before purchasing separately. (They are with the link below)
 > - Before buying something else, it is recommended to ask first in the corresponding discord channel.
+> - If you source your screws yourself instead of using the kits, make sure you use **flat head screws**, if does not matter if they are type torx or phillips.
+<img width="480" height="218" alt="image" src="https://github.com/user-attachments/assets/b3a79ff9-8b90-4d45-8f15-e017cfac118e" />
+
 
 ### Build Configuration Summary
 - **Basic Build (No Arms):** Skip components marked "(only if building the arms)" - you'll need 4 MG996R servos and 1 kit of M3 screws
