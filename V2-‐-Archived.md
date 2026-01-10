@@ -409,7 +409,7 @@ Step 2: Clone the Driver Repo
 
 Open a terminal and run:
 ```bash
-git clone https://github.com/ubopod/WM8960-Audio-HAT.git
+git clone -b V2 https://github.com/TARS-AI-Community/TARS-AI
 ```
 ```bash
 cd WM8960-Audio-HAT
