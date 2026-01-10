@@ -1,4 +1,5 @@
 **⚠️ Reference the V2 branch in the repo for the right Code & 3d printed STL Files to use.**
+https://github.com/TARS-AI-Community/TARS-AI/tree/V2
 
 # ⚙️ Components Required
 
