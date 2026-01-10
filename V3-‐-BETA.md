@@ -1,4 +1,4 @@
-🚨 V3 Code and Parts will be released Soon and will be in BETA, Meaning more change will come.
+🚨 Some improvements will continue to happen, this is in BETA
 
 🚨 Note: Always disconnect the Raspberry pi from power source before connecting wires to it.
 
