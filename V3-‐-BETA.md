@@ -243,9 +243,9 @@
 </table>
 
 
-# Screw Count by Build Type
+# 🔩 Screw Count by Build Type
 
-## BUILD WITHOUT ARMS (Legs Only)
+BUILD WITHOUT ARMS (Legs Only)
 
 | Screw Type | Quantity Needed | Notes |
 |------------|----------------|-------|
@@ -258,12 +258,13 @@
 | **M3x20mm** | **18** | Servo mounting and hull assembly |
 | **M3x35mm** | **4** | Leg mount assembly channels |
 | **Self-tapping screws** | **6-7** | *Included with MG996R servos* (PCA9685, servo horns, optional INA260) |
+| **M2.5 screws** | **2** | *Included with screen* (Screen mounting) |
 
 **Total M3 screws needed: ~116**
 
 ---
 
-## BUILD WITH ARMS (Full Build)
+BUILD WITH ARMS (Full Build)
 
 | Screw Type | Quantity Needed | Notes |
 |------------|----------------|-------|
@@ -276,14 +277,13 @@
 | **M3x20mm** | **18** | Servo mounting and hull assembly |
 | **M3x35mm** | **4** | Leg mount assembly channels |
 | **Self-tapping screws** | **14-15** | *Included with MG996R & MG90s servos* (PCA9685, all servo horns, optional INA260) |
-| **M2.5 screws** | **4** | *Included with MG90s servos* (Forearm & hand servo horns) |
+| **M2.5 screws** | **6** | *Included with screen (2) & MG90s servos (4)* (Screen mounting, forearm & hand servo horns) |
 
 **Total M3 screws needed: ~140**
 
 ---
 
----
-
+**Note:** The documentation recommends purchasing 1 M3 screw kit for the basic build or 2 kits for the full arms build.
 
 
 # 🖨️ 3D Printing Guide
