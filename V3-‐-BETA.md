@@ -242,6 +242,46 @@
 </tbody>
 </table>
 
+
+# Screw Count by Build Type
+
+## BUILD WITHOUT ARMS (Legs Only)
+
+| Screw Type | Quantity Needed | Notes |
+|------------|----------------|-------|
+| **M3x5mm** | **17** | Electronics, camera, audio, servo controller |
+| **M3x8mm** | **15** | Electronics, torso assembly, speakers |
+| **M3x10mm** | **12** | Chassis connectors |
+| **M3x12mm** | **16** | Lids and covers |
+| **M3x16mm** | **12** | Bottom assembly, leg-to-hull connection |
+| **M3x18mm** | **12** | Leg mount, servo clips |
+| **M3x20mm** | **18** | Servo mounting and hull assembly |
+| **M3x35mm** | **4** | Leg mount assembly channels |
+| **Self-tapping screws** | **6-7** | *Included with MG996R servos* (PCA9685, servo horns, optional INA260) |
+
+**Total M3 screws needed: ~116**
+
+---
+
+## BUILD WITH ARMS (Full Build)
+
+| Screw Type | Quantity Needed | Notes |
+|------------|----------------|-------|
+| **M3x5mm** | **17** | Electronics, camera, audio, servo controller |
+| **M3x8mm** | **35** | Electronics, torso, speakers, fingers, arm lids |
+| **M3x10mm** | **14** | Chassis connectors, forearm pushers |
+| **M3x12mm** | **28** | Lids, arm servos, arm shaft assemblies |
+| **M3x16mm** | **12** | Bottom assembly, leg-to-hull connection |
+| **M3x18mm** | **12** | Leg mount, servo clips |
+| **M3x20mm** | **18** | Servo mounting and hull assembly |
+| **M3x35mm** | **4** | Leg mount assembly channels |
+| **Self-tapping screws** | **14-15** | *Included with MG996R & MG90s servos* (PCA9685, all servo horns, optional INA260) |
+| **M2.5 screws** | **4** | *Included with MG90s servos* (Forearm & hand servo horns) |
+
+**Total M3 screws needed: ~140**
+
+---
+
 ---
 
 
