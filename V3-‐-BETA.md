@@ -746,6 +746,11 @@ Put the Servo Connector Arm on top of each side and use **2 M3x8mm screws** to s
 
 ---
 
+![sds](https://github.com/user-attachments/assets/57622149-254f-4935-96da-18be62531b6a)
+
+
+---
+
 ## Step 9: Final Servo Mounting
 
 ![Servo Mounting](https://github.com/user-attachments/assets/79c3c752-8608-41dd-bef9-e00f47813b0d)
