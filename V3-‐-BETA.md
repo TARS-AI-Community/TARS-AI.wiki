@@ -889,3 +889,6 @@ You can now power off the servos using the app-servotester.py:
 Join the Lower Leg to the Hull using **4 M3x16mm screws**. Do the same for the other side.
 
 
+# 🎯 Calibration and Offsets
+
+This section is under construction, but the instructions are also located here, in this video: https://www.youtube.com/watch?v=We_4mcOO7hI&t=20s
