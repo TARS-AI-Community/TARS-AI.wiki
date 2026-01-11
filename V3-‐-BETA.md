@@ -798,14 +798,6 @@ Join the Lower Leg to the Hull using **4 M3x16mm screws**. Do the same for the o
 
 Note: This is using the left leg parts, the right leg mirrors the left one.
 
-Servo ID's:
-Left Arm (MG996R): 
-Left Forearm (MG90S):
-Left Hand (MG90S):
-Right Arm (MG996R):
-Right Forearm (MG90S):
-Right Hand (MG90S):
-
 ## Step 1: lower case assembly
 
 <img width="505" height="461" alt="image" src="https://github.com/user-attachments/assets/96ed5946-d953-468c-82f3-eaaba5a9baaa" />
@@ -861,5 +853,53 @@ Right Hand (MG90S):
 <img width="706" height="440" alt="image" src="https://github.com/user-attachments/assets/20e12c0c-7f46-466f-b8f5-1ea67632906d" />
 
 6. Install a MG996R servo, oriented like on the image, make sure the wires from the other servo and speaker go to the sides of the servo so they do not get pinched under. Use 4 m3x12mm screws to hold it in place.
+
+<img width="710" height="485" alt="image" src="https://github.com/user-attachments/assets/90075731-aec9-4b8a-a29e-aa03f3664fae" />
+
+7. Prepare the parts that will extend the main arm. Cut one of the 2 pron servo horn that came with the MG996R servo, like we did for servo 0 and 1. Use a m3x12mm screw to connect the Leg Arm Shaft and the Leg Arm Pusher, the Arm Shaft should be able to move freely.
+
+<img width="701" height="706" alt="image" src="https://github.com/user-attachments/assets/57622149-254f-4935-96da-18be62531b6a" />
+
+8. Use 1 m3x12mm screw to join the Leg Main Arm Case with the Arm Shaft.
+
+
+9. Connect the servos to their extensions.
+
+Servo ID's:
+Left Arm (MG996R): 4
+Left Forearm (MG90S): 5
+Left Hand (MG90S): 6
+Right Arm (MG996R): 7
+Right Forearm (MG90S): 8
+Right Hand (MG90S): 9
+
+<img width="800" height="373" alt="image" src="https://github.com/user-attachments/assets/24370876-1f64-43a4-968c-06dd4bb22674" />
+
+- Run the app-servotester.py script and set the servo to their preset values.
+
+<img width="783" height="961" alt="image" src="https://github.com/user-attachments/assets/ce28f87c-a3d7-45a0-835f-44a1933860ed" />
+
+- Keep the servo under power while you connect the arms to them. Don't force the servo to rotate, they are under power so will try to retain their positions. Make sure the cases are oriented like the image, this is the neutral position.
+-- Main Arm servo (Blue): Use the servo horn we cut, place it under the 3d printed Arm Pusher and use a m3x8mm screw to fix on the servo.
+-- Forearm servo (Red): Use one of the 1 pron servo horn that came with the MG90s, place it at parallel with the case as much as possible, use the m2.5 screw that came with the servo kit to secure it in place. If it's not totally parralel, we can adjust the offsets to make it.
+-- Hand servo (Green>: Use 1 m3x10mm to link the Forearm Pusher to the rods and use the m2.5 screw that came with the servo kit to fix it in place on the servo.
+
+- You can now power off the servo using the app-servotester.py
+
+## Step 4: Install the Lids.
+
+<img width="884" height="443" alt="image" src="https://github.com/user-attachments/assets/c38cb5ff-789f-46a3-afef-7682b5fb9591" />
+
+- Use 6 m3x8mm to assemble the Main Arm Lid and the Forearm Lid. The Leg Upper Lid normally snaps into place but you can add an m3x8mm screw to secure it too if you want(the hole is on the side of the case.
+
+## Step 5: Join Lower Leg to Hull
+
+![Lower Leg to Hull Connection](https://github.com/user-attachments/assets/7bb67158-61fd-41f4-b66e-6bef17c19d01)
+
+Join the Lower Leg to the Hull using **4 M3x16mm screws**.
+
+
+
+
 
 
