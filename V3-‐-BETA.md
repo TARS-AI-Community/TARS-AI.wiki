@@ -855,11 +855,11 @@ Note: This is using the left leg parts, the right leg mirrors the left one.
 
 5. Use 2 length of filament to link the Leg Case with the Hinge and the Main Arm Case.
 
-![Leg Hinge Assembly](https://github.com/user-attachments/assets/20e12c0c-7f46-466f-b8f5-1ea67632906d)
+![Leg Hinge Assembly](https://github.com/user-attachments/assets/90075731-aec9-4b8a-a29e-aa03f3664fae)
 
 6. Join the Lower Case with the Main arm case, using the Leg Hinge and **2 lengths of filament**. Make sure the filament goes all the way through the Leg Case as there is a cutout there to allow removal of the filament if needed
 
-![MG996R Installation](https://github.com/user-attachments/assets/90075731-aec9-4b8a-a29e-aa03f3664fae)
+![MG996R Installation](https://github.com/user-attachments/assets/20e12c0c-7f46-466f-b8f5-1ea67632906d)
 
 7. Install a **MG996R servo**, oriented like on the image. Make sure the wires from the other servo and speaker go to the sides of the servo so they do not get pinched under. Use **4 M3x12mm screws** to hold it in place
 
