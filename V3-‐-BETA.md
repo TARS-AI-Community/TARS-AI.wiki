@@ -844,8 +844,6 @@ Note: This is using the left leg parts, the right leg mirrors the left one.
 - **Right Forearm** (MG90S): 8
 - **Right Hand** (MG90S): 9
 
-![Servo Preset Script](https://github.com/user-attachments/assets/24370876-1f64-43a4-968c-06dd4bb22674)
-
 Run the app-servotester.py script and set the servos to their preset values:
 ```bash
 cd TARS-AI
