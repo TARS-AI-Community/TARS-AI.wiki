@@ -283,9 +283,6 @@ BUILD WITH ARMS (Full Build)
 
 ---
 
-**Note:** The documentation recommends purchasing 1 M3 screw kit for the basic build or 2 kits for the full arms build.
-
-
 # 🖨️ 3D Printing Guide
 
 - **Layer height:** 0.2 mm  
