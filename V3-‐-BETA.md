@@ -677,6 +677,7 @@ cd src
 source .venv/bin/activate
 python app-servotester.py
 ```
+**Choose option 2:** Terminal Mode (text-based)
 
 **Run Command 1:** Set all servos to preset position
 
@@ -704,7 +705,7 @@ Put the Servo Connector Arm on top of each side and use **2 M3x8mm screws** to s
 
 **At this stage, you can disable power to the servos using the script:**
 
-**Run Command 4:** Disable all servos
+**Run Command 2:** Disable all servos
 
 ---
 
@@ -847,8 +848,12 @@ Note: This is using the left leg parts, the right leg mirrors the left one.
 
 Run the app-servotester.py script and set the servos to their preset values:
 ```bash
+cd TARS-AI
+cd src
+source .venv/bin/activate
 python app-servotester.py
 ```
+**Choose option 2:** Terminal Mode (text-based)
 
 **Run Command 1:** Set all servos to preset position
 
@@ -862,7 +867,7 @@ Keep the servos under power while you connect the arms to them. Don't force the 
 
 You can now power off the servos using the app-servotester.py:
 
-**Run Command 4:** Disable all servos
+**Run Command 2:** Disable all servos
 
 ---
 
