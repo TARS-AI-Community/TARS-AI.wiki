@@ -853,19 +853,15 @@ Note: This is using the left leg parts, the right leg mirrors the left one.
 
 ![Forearm Assembly](https://github.com/user-attachments/assets/ace814aa-bd56-465a-a720-b29bfc9131f5)
 
-5. Use 2 length of filament to link the Leg Case with the Hinge and the Main Arm Case.
-
-![Leg Hinge Assembly](https://github.com/user-attachments/assets/90075731-aec9-4b8a-a29e-aa03f3664fae)
-
-6. Join the Lower Case with the Main arm case, using the Leg Hinge and **2 lengths of filament**. Make sure the filament goes all the way through the Leg Case as there is a cutout there to allow removal of the filament if needed
+5. Join the Lower Case with the Main arm case, using the Leg Hinge and **2 lengths of filament**. Make sure the filament goes all the way through the Leg Case as there is a cutout there to allow removal of the filament if needed
 
 ![MG996R Installation](https://github.com/user-attachments/assets/20e12c0c-7f46-466f-b8f5-1ea67632906d)
 
-7. Install a **MG996R servo**, oriented like on the image. Make sure the wires from the other servo and speaker go to the sides of the servo so they do not get pinched under. Use **4 M3x12mm screws** to hold it in place
+6. Install a **MG996R servo**, oriented like on the image. Make sure the wires from the other servo and speaker go to the sides of the servo so they do not get pinched under. Use **4 M3x12mm screws** to hold it in place
 
-![Arm Extension Parts](https://github.com/user-attachments/assets/57622149-254f-4935-96da-18be62531b6a)
+![servo horn](https://github.com/user-attachments/assets/90075731-aec9-4b8a-a29e-aa03f3664fae)
 
-8. Prepare the parts that will extend the main arm. Cut one of the **2 prong servo horns** that came with the MG996R servo, like we did for servo 0 and 1. Use **1 M3x12mm screw** to connect the Leg Arm Shaft and the Leg Arm Pusher - the Arm Shaft should be able to move freely
+7. Prepare the parts that will extend the main arm. Cut one of the **2 prong servo horns** that came with the MG996R servo, like we did for servo 0 and 1. Use **1 M3x12mm screw** to connect the Leg Arm Shaft and the Leg Arm Pusher - the Arm Shaft should be able to move freely
 
 ![Arm Shaft Connection](https://github.com/user-attachments/assets/57622149-254f-4935-96da-18be62531b6a)
 
@@ -875,7 +871,7 @@ Note: This is using the left leg parts, the right leg mirrors the left one.
 
 ## Step 4: Connect and Position Servos
 
-9. Connect the servos to their extensions
+Connect the servos to their extensions
 
 **Servo ID's:**
 - **Left Arm** (MG996R): 4
