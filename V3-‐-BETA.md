@@ -806,13 +806,17 @@ Note: This is using the left leg parts, the right leg mirrors the left one.
 
 2. Add another **MG90s** to the forearm case, feeding the wires through the same holes in the main arm case and use **2 self-tapping screws** to hold it in place
 
-![Finger Rods](https://github.com/user-attachments/assets/6ac4f405-7767-4437-a158-72f5078bd10c)
+![Finger Rods](https://github.com/user-attachments/assets/523a3c51-fff8-4a57-80ab-ae5b7d910b2b)
 
 3. Install both of the rods on the fingers following this image for the orientation (Finger 1 with Rod 1, Finger 2 with Rod 2), use **2 M3x8mm screws**. The rods should be able to move freely but not have too much slack
 
-![Forearm Assembly](https://github.com/user-attachments/assets/ace814aa-bd56-465a-a720-b29bfc9131f5)
+![Finger Rods](https://github.com/user-attachments/assets/6ac4f405-7767-4437-a158-72f5078bd10c)
 
 4. Use a length of filament to join the forearm case with both of the fingers
+
+![Forearm Assembly](https://github.com/user-attachments/assets/ace814aa-bd56-465a-a720-b29bfc9131f5)
+
+5. Use 2 length of filament to link the Leg Case with the Hinge and the Main Arm Case.
 
 ![Leg Hinge Assembly](https://github.com/user-attachments/assets/20e12c0c-7f46-466f-b8f5-1ea67632906d)
 
