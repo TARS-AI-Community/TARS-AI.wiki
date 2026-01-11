@@ -791,3 +791,75 @@ Place the Lid on the Lower Leg Case and secure it using **4 M3x12mm screws**. Do
 ![Lower Leg to Hull Connection](https://github.com/user-attachments/assets/7bb67158-61fd-41f4-b66e-6bef17c19d01)
 
 Join the Lower Leg to the Hull using **4 M3x16mm screws**. Do the same for the other side.
+
+---
+
+# 📋 Legs with Arms
+
+Note: This is using the left leg parts, the right leg mirrors the left one.
+
+Servo ID's:
+Left Arm (MG996R): 
+Left Forearm (MG90S):
+Left Hand (MG90S):
+Right Arm (MG996R):
+Right Forearm (MG90S):
+Right Hand (MG90S):
+
+## Step 1: lower case assembly
+
+<img width="505" height="461" alt="image" src="https://github.com/user-attachments/assets/96ed5946-d953-468c-82f3-eaaba5a9baaa" />
+
+1. Route the speaker assembly into the lower leg case.
+2. Slide the footpad into the grooves of the lower leg case.
+
+
+<img width="475" height="200" alt="image" src="https://github.com/user-attachments/assets/35d1af4a-f683-4185-a3f0-5442f2072379" />
+
+3. Fix the speaker to the lower case lid using 2 m3x8mm screws.
+
+<img width="849" height="818" alt="image" src="https://github.com/user-attachments/assets/6438af20-ab02-4824-a972-1228ad09982e" />
+
+4. Insert the lid on the lower case and bolt it in place using 4 m3x12mm screws.
+
+
+## Step 2: Magnets.
+
+<img width="661" height="413" alt="image" src="https://github.com/user-attachments/assets/1c105acf-e7ef-4c22-93fc-a62b3188c4bb" />
+
+1. Insert a magnet in the lower leg case, push it firmly in place, is should remain there but if it's too loose, you can add a bit of glue (or hot glue)
+
+<img width="641" height="485" alt="image" src="https://github.com/user-attachments/assets/6c3de5e4-e5d6-4835-a1b6-a97055c93c0b" />
+
+2. Add another magnet in the finger 2 part. Make sure the orientation of the magnet will pull the finger toward the lower leg case. You can use the finger plug to push it in place. (Add glue if you think it's too loose.)
+
+<img width="700" height="352" alt="image" src="https://github.com/user-attachments/assets/6d364c9f-0c1d-4028-ac78-dc7ce6b902c5" />
+
+
+## Step 3: Installing the servos.
+
+
+<img width="718" height="431" alt="image" src="https://github.com/user-attachments/assets/ba26096f-5fa6-4c45-8429-e87dbbdbc6d4" />
+
+1. Add 1 MG90s to the main arm case, feed the wire through the holes like on the image and secure it with 2 of the self-tapping screw that come with the servo.
+
+<img width="723" height="531" alt="image" src="https://github.com/user-attachments/assets/631e12fe-ba61-4cf6-a682-6edc7cec1d22" />
+
+2. Add another MG90s to the forearm case, feeding the wires through the same holes in the main arm case and use 2 of the self-tapping screws to hold it in place.
+
+
+3. Install both of the rods on the fingers following this image for the orientation (Finger 1 with Rod 1, Finger 2 with Rod 2), use 2 m3x8mm screw. The rods should be able to move freely but not have too much slack.
+
+<img width="721" height="332" alt="image" src="https://github.com/user-attachments/assets/6ac4f405-7767-4437-a158-72f5078bd10c" />
+
+4. Use a length of filament to join the forearm case with both of the fingers.
+
+<img width="721" height="419" alt="image" src="https://github.com/user-attachments/assets/ace814aa-bd56-465a-a720-b29bfc9131f5" />
+
+5. Join the Lower Case with the Main arm case, using the Leg Hinge and 2 length of filament. Make sure the filament goes all the way through the Leg Case as there is a cutout there to allow to remove the filament if needed.
+
+<img width="706" height="440" alt="image" src="https://github.com/user-attachments/assets/20e12c0c-7f46-466f-b8f5-1ea67632906d" />
+
+6. Install a MG996R servo, oriented like on the image, make sure the wires from the other servo and speaker go to the sides of the servo so they do not get pinched under. Use 4 m3x12mm screws to hold it in place.
+
+
