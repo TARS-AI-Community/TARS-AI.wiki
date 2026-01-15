@@ -352,7 +352,7 @@ It should look like this once completed.
 
 ## Step 4: Create Wire Loom and Final Connections
 
-![Wire Loom Diagram](https://github.com/user-attachments/assets/cd38719a-46b0-4276-98e9-645ef41bd013)
+![Wire Loom Diagram](https://github.com/user-attachments/assets/07419257-c52f-4756-88c1-c4b5f524a435)
 
 - Create the wire loom to connect the PCA9685 and the INA260 (if using) to the Raspberry Pi following this schema. 
 - Use about **35cm of wire length** for the wires going to the PCA9685. 
