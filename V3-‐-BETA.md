@@ -2,7 +2,6 @@
 
 🚨 Note: Always disconnect the Raspberry pi from power source before connecting wires to it.
 
-* The instructions to build the Arms will follow soon.
 
 # 📋 Bill of Materials
 
