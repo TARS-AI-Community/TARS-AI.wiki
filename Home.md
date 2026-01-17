@@ -20,6 +20,7 @@ It is recommended to use the current version to avoid potential issues.
 **:wrench: Hardware**
 
 - Added an extra servo in the torso, allowing each leg to lift independently. This enables more movement possibilities and provides more lifting force, which is important since the arms version is heavier.
+- No Soldering (unless you make your own usb cable or use an INA260)
 - Smaller battery, but still around 3 hours of continuous runtime with the screen on.
 - Added support for a dual-screen option, using lower-resolution displays for a cheaper overall cost.
 - Switched to a USB sound card (no drivers required). Microphones now point directly outside the case, resulting in much better audio capture.
