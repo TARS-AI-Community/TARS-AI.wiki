@@ -107,7 +107,7 @@
 <td><a href="https://www.amazon.com/dp/B0DF7T3LG1" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
-<td>LM2596 DC 5A Adjustable Buck Converter</td>
+<td>DC 5A Adjustable Buck Converter</td>
 <td>Step-down converter for the servos (12V to 6V)</td>
 <td>1</td>
 <td><a href="https://www.amazon.com/dp/B085T73CSD" target="_blank">(Buy)</a></td>
