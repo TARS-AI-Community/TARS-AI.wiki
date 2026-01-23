@@ -797,6 +797,42 @@ Install the Hull Lid using **4 M3x12mm screws**.
 
 ---
 
+
+# 🦿 Legs (No Arm Version)
+
+## Step 1: Install Speakers on Lower Leg Lid
+
+![Speaker Installation](https://github.com/user-attachments/assets/e4ad1556-d2f4-431d-b523-6a196aae46a1)
+
+Place the speakers on the Lower Leg Lid and set it in place using **2 M3x8mm screws**. Do the same thing for the other side.
+
+---
+
+## Step 2: Install Footpad
+
+![Footpad Installation](https://github.com/user-attachments/assets/962bc082-eede-492d-8c56-b1cb0095338d)
+
+Slide the foot pad on the lower leg case. Do the same thing for the other side.
+
+---
+
+## Step 3: Attach Lower Leg Lid
+
+![Lower Leg Lid Installation](https://github.com/user-attachments/assets/13a036c1-5bde-4c6a-a36d-23203d9c3ee6)
+
+Place the Lid on the Lower Leg Case and secure it using **4 M3x12mm screws**. Do the same thing for the other side.
+
+---
+
+## Step 4: Join Lower Leg to Hull
+
+![Lower Leg to Hull Connection](https://github.com/user-attachments/assets/7bb67158-61fd-41f4-b66e-6bef17c19d01)
+
+Join the Lower Leg to the Hull using **4 M3x16mm screws**. Do the same for the other side.
+
+
+---
+
 # 🦾 Legs with Arms
 
 Note: This is using the left leg parts, the right leg mirrors the left one.
