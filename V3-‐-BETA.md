@@ -4,6 +4,7 @@ This project is self-funded and built in spare time. If you’d like to help off
 
 
 🚨 Some improvements will continue to happen, this is in BETA
+
 🚨 Note: Always disconnect the Raspberry pi from power source before connecting wires to it.
 
 # 📋 Bill of Materials
