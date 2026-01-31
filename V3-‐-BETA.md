@@ -1,8 +1,8 @@
+This project is self-funded and built in spare time. If you’d like to help offset hardware and prototyping costs, you can buy me a coffee. Small contributions go a long way toward faster iterations and new features.
+https://buymeacoffee.com/atomikspace
+
 🚨 Some improvements will continue to happen, this is in BETA
-
 🚨 Note: Always disconnect the Raspberry pi from power source before connecting wires to it.
-
-<script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="atomikspace" data-color="#5F7FFF" data-emoji=""  data-font="Lato" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#ffffff" data-coffee-color="#FFDD00" ></script>
 
 # 📋 Bill of Materials
 
