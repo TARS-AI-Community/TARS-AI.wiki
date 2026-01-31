@@ -1,6 +1,6 @@
 This project is self-funded and built in spare time. If you’d like to help offset hardware and prototyping costs, you can buy me a coffee. Small contributions go a long way toward faster iterations and new features.
 
-<a href="https://buymeacoffee.com/atomikspace" target="_blank">☕ Buy me a coffee</a>
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/atomikspace)
 
 
 🚨 Some improvements will continue to happen, this is in BETA
