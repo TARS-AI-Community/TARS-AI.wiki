@@ -83,21 +83,21 @@ This project is self-funded and built in spare time. If you’d like to help off
 <!-- Display -->
 <tr>
 <td rowspan="4" bgcolor="#e8e8e8"><strong>Display</strong></td>
-<td bgcolor="#fff3cd"><strong>5" 1024x600 UeeKKoo LCD Display ⚠️ CHOOSE ONE</strong></td>
+<td bgcolor="#fff3cd"><strong>5" 1024x600 UeeKKoo SPI Display ⚠️ CHOOSE ONE</strong></td>
 <td><strong>Higher resolution display option</strong></td>
 <td>1 – (1 needed)</td>
 <td><a href="https://www.amazon.com/dp/B0DDTSZ5PQ" target="_blank">(Buy)</a></td>
 </tr>
 
 <tr>
-<td bgcolor="#fff3cd"><strong>5" 800x480 Hosyond LCD Display ⚠️ CHOOSE ONE</strong></td>
+<td bgcolor="#fff3cd"><strong>5" 800x480 Hosyond SPI Display ⚠️ CHOOSE ONE</strong></td>
 <td><strong>Standard resolution display option</strong></td>
 <td>1 – (1 needed)</td>
 <td><a href="https://www.amazon.com/dp/B0CXTFN8K9" target="_blank">(Buy)</a></td>
 </tr>
 
 <tr>
-<td bgcolor="#fff3cd"><strong>5" 800x480 Waveshare LCD Display ⚠️ CHOOSE ONE</strong></td>
+<td bgcolor="#fff3cd"><strong>5" 800x480 Waveshare SPI Display ⚠️ CHOOSE ONE</strong></td>
 <td><strong>Standard resolution display option</strong></td>
 <td>1 – (1 needed)</td>
 <td><a href="https://www.amazon.com/dp/B08H23KB1G" target="_blank">(Buy)</a></td>
