@@ -26,8 +26,6 @@ This project is self-funded and built in spare time. If you’d like to help off
 - 2 screw Kits is more than actually required for the build with arms but I guess they will serve for other projects. I will add a complete list with totals soon if anyone want to purchase exactly what is required.
 - **⚠️ Important:** The arm version can be built at a later time, but it is strongly suggested to install the extension cables during the initial build so that you do not have to disassemble anything when ready to add them.
 - There are 2 different screen supports (one 1024x600 and one 800x480). Print the one required for the screen you have bought.
-
----
 <table border="1" cellpadding="8" cellspacing="0">
 <thead>
 <tr bgcolor="#4CAF50">
@@ -39,6 +37,7 @@ This project is self-funded and built in spare time. If you’d like to help off
 </tr>
 </thead>
 <tbody>
+
 <!-- 3D Printing -->
 <tr>
 <td rowspan="4" bgcolor="#e8e8e8"><strong>3D Printing</strong></td>
@@ -83,21 +82,30 @@ This project is self-funded and built in spare time. If you’d like to help off
 
 <!-- Display -->
 <tr>
-<td rowspan="3" bgcolor="#e8e8e8"><strong>Display</strong></td>
+<td rowspan="4" bgcolor="#e8e8e8"><strong>Display</strong></td>
 <td bgcolor="#fff3cd"><strong>5" 1024x600 LCD Display ⚠️ CHOOSE ONE</strong></td>
 <td><strong>Higher resolution display option</strong></td>
 <td>1 – (1 needed)</td>
 <td><a href="https://www.amazon.com/dp/B0DDTSZ5PQ" target="_blank">(Buy)</a></td>
 </tr>
+
 <tr>
 <td bgcolor="#fff3cd"><strong>5" 800x480 LCD Display ⚠️ CHOOSE ONE</strong></td>
 <td><strong>Standard resolution display option</strong></td>
 <td>1 – (1 needed)</td>
 <td><a href="https://www.amazon.com/dp/B0CXTFN8K9" target="_blank">(Buy)</a></td>
 </tr>
+
+<tr>
+<td bgcolor="#fff3cd"><strong>5" 800x480 Waveshare LCD Display ⚠️ CHOOSE ONE</strong></td>
+<td><strong>Official Waveshare 5-inch display (high quality, widely supported)</strong></td>
+<td>1 – (1 needed)</td>
+<td><a href="https://www.amazon.com/dp/B08H23KB1G" target="_blank">(Buy)</a></td>
+</tr>
+
 <tr>
 <td>200mm DSI Ribbon Cable <strong><font color="#388e3c">(OPTIONAL)</font></strong></td>
-<td>Prevents having to fold the cable that come with the screen</td>
+<td>Prevents having to fold the cable that comes with the screen</td>
 <td>1</td>
 <td><a href="https://www.amazon.com/dp/B0D12N6TLW" target="_blank">(Buy)</a></td>
 </tr>
@@ -111,7 +119,7 @@ This project is self-funded and built in spare time. If you’d like to help off
 <td><a href="https://www.amazon.com/dp/B0DF7T3LG1" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
-<td>Xl4015E DC 5A Adjustable Buck Converter</td>
+<td>XL4015E DC 5A Adjustable Buck Converter</td>
 <td>Step-down converter for the servos (12V to 6V)</td>
 <td>1</td>
 <td><a href="https://www.amazon.com/dp/B085T73CSD" target="_blank">(Buy)</a></td>
@@ -174,7 +182,7 @@ This project is self-funded and built in spare time. If you’d like to help off
 <td><a href="https://www.amazon.com/dp/B0D7M2Y2BR" target="_blank">(Buy)</a></td>
 </tr>
 <tr bgcolor="#e3f2fd">
-<td><strong>MG90s Servos (only if building the arms)</strong></td>
+<td><strong>MG90S Servos (only if building the arms)</strong></td>
 <td>Servos for the forearms and hands</td>
 <td>1 – (4 needed if building the arms)</td>
 <td><a href="https://www.amazon.com/dp/B0CP98TZJ2" target="_blank">(Buy)</a></td>
@@ -242,6 +250,7 @@ This project is self-funded and built in spare time. If you’d like to help off
 <td>1 kit or 2 if building the arms</td>
 <td><a href="https://www.amazon.com/dp/B0B38GL3F8" target="_blank">(Buy)</a></td>
 </tr>
+
 </tbody>
 </table>
 
