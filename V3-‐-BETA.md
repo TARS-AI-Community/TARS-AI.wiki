@@ -1,7 +1,3 @@
-This project is self-funded and built in spare time. If you’d like to help offset hardware and prototyping costs, you can buy me a coffee. Small contributions go a long way toward faster iterations and new features.
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/atomikspace)
-
 
 🚨 Some improvements will continue to happen, this is in BETA
 
@@ -973,3 +969,9 @@ Join the Lower Leg to the Hull using **4 M3x16mm screws**. Do the same for the o
 # 🎯 Calibration and Offsets
 
 This section is under construction, but the instructions are also located here, in this video: https://www.youtube.com/watch?v=We_4mcOO7hI&t=20s
+
+---
+
+This project is self-funded and built in spare time. If you’d like to help offset hardware and prototyping costs, you can buy me a coffee. Small contributions go a long way toward faster iterations and new features.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/atomikspace)
