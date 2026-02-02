@@ -306,6 +306,8 @@ BUILD WITH ARMS (Full Build)
 - Print the **calibration guide** first to verify your printer tolerances.  
   All parts are designed with additional clearance to accommodate up to **±0.02 mm** dimensional deviation.
 
+[3D Parts](https://github.com/TARS-AI-Community/TARS-AI/tree/V3/3d%20Printer%20Files)
+
 ---
 
 # 🔌 Electronics Assembly
