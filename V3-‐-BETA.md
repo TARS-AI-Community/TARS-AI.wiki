@@ -378,7 +378,8 @@ It should look like this once completed.
 
 ![USB Audio Board Installation](https://github.com/user-attachments/assets/3c31dcff-1c76-4bc0-ba73-45948d541b79)
 
-- Remove the plastic casing on the USB to AUDIO board
+- Remove the plastic casing on the USB to AUDIO board:
+* ⚠️ Some module have hot glue under the board, be careful when trying to take it out of the case. A new part will be released soon too where you do not need to remove it from the cover. (In a day or 2)
 - Install it on the Lower Chassis Lid using **2 M3x5mm screws**
 - Using Velcro Straps, install the Battery on the Chassis Lid in the orientation shown
 - If the Velcro Straps are too long, you can cut them
