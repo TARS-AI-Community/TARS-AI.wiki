@@ -376,11 +376,10 @@ It should look like this once completed.
 
 ## Step 1: Install USB Audio Board and Battery
 
-![USB Audio Board Installation](https://github.com/user-attachments/assets/3c31dcff-1c76-4bc0-ba73-45948d541b79)
+![USB Audio Board Installation](https://github.com/user-attachments/assets/2445bb0c-04f0-4e86-a4d6-809a9eea1b2a)
 
-- Remove the plastic casing on the USB to AUDIO board:
-* ⚠️ Some module have hot glue under the board, be careful when trying to take it out of the case. A new part will be released soon too where you do not need to remove it from the cover. (In a day or 2)
-- Install it on the Lower Chassis Lid using **2 M3x5mm screws**
+- Remove the top plastic casing on the USB to AUDIO board, use something to pry it open, it's only a press fit casing.
+- Install it on the Lower Chassis Lid using the Soundcard Brace and **2 M3x5mm screws**
 - Using Velcro Straps, install the Battery on the Chassis Lid in the orientation shown
 - If the Velcro Straps are too long, you can cut them
 
