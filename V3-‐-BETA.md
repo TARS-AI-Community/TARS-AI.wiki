@@ -159,7 +159,7 @@
 <td><a href="https://www.amazon.com/dp/B0D9W8B97B" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
-<td>40cm Dupont Cables (Male to Female)</td>
+<td>40cm Dupont Cables (Female to Female)</td>
 <td>Connection cables for INA260 and PCA9685</td>
 <td>1 – (8 needed)</td>
 <td><a href="https://www.amazon.com/dp/B07GCZV4BS" target="_blank">(Buy)</a></td>
