@@ -435,7 +435,7 @@ It should look like this once completed.
 
 - **Raspberry Pi 5**
 - **Active Cooler**
-- **microSD card** (16 GB minimum, 32 GB+ recommended)
+- **microSD card** (32 GB minimum, 64 GB+ recommended)
 - **microSD card reader** for your computer
 - **Keyboard and mouse** (Optional, you can SSH, or VNC *)
 - **HDMI cable + Micro HDMI adapter + monitor** (Optional, we can use the screen we installed above or you can use VNC *)
