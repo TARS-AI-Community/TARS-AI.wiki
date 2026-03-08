@@ -69,10 +69,10 @@
 <!-- Core Components -->
 <tr>
 <td rowspan="2" bgcolor="#e8e8e8"><strong>Core Components</strong></td>
-<td>Raspberry Pi 5 (4GB+ RAM)</td>
+<td>Raspberry Pi 5 (4GB+ RAM) (8GB recommended)</td>
 <td>Main computing unit</td>
 <td>1</td>
-<td><a href="https://www.amazon.com/dp/B0CK2FCG1K" target="_blank">(Buy)</a></td>
+<td><a href="https://www.amazon.com/Raspberry-Pi-8GB-SC1112-Quad-core/dp/B0CK2FCG1K" target="_blank">(Buy)</a></td>
 </tr>
 <tr>
 <td>Raspberry Pi 5 Active Cooler</td>
