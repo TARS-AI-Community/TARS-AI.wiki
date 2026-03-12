@@ -415,8 +415,8 @@ It should look like this once completed.
 ![DSI Connection Diagram](https://github.com/user-attachments/assets/0cef9750-a301-4eae-a612-0613985373a6)
 
 - When needed, connect the Screen and Camera to the DSI Connectors on the Raspberry Pi (Be gentle with these connectors, they are easy to break):
-  - **CAM/DSI 0** = Camera
-  - **CAM/DSI 1** = Screen
+  - **CAM/DSI 0** = Screen
+  - **CAM/DSI 1** = Camera
 
 ---
 
