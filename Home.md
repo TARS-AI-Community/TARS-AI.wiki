@@ -19,7 +19,7 @@ It is recommended to use the current version to avoid potential issues.
 
 * [V1 | - **Archived** - First version, Using TPU for the joints](./V1-‐-Archived)
 * [V2 | - **Archived** - Working arms, Improved UI](./V2-‐-Archived)
-* [V3 | - **Current** - Still in BETA, some adjustments might be made. Easier To build, Each leg is independant](./V3-‐-BETA)
+* [V3 | - **Current** -  OS: Amelia, Easier To build, Each leg is independant](./V3)
 
 ## V3 Updates over V2
 
