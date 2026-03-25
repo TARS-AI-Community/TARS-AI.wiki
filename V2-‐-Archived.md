@@ -411,7 +411,7 @@ Step 2: Clone the Driver Repo
 
 Open a terminal and run:
 ```bash
-git clone -b V2 https://github.com/TARS-AI-Community/TARS-AI
+git clone https://github.com/waveshare/WM8960-Audio-HAT
 ```
 ```bash
 cd WM8960-Audio-HAT
@@ -449,7 +449,7 @@ Note: The microphone works best when the recording volume is set slightly below 
 sudo apt install python3-venv -y
 ```
 ```bash
-git clone https://github.com/TARS-AI-Community/TARS-AI
+git clone -b V2 https://github.com/TARS-AI-Community/TARS-AI
 ```
 3. Navigate to the cloned directory:
 ```bash
